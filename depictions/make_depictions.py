@@ -17,11 +17,12 @@ PACKAGES = {
         "features": """**Home Screen**
 - Hide the home bar, Today view, App Library, page dots, Search button, icon labels, notification badges
 - Folders: hide the background, or show the folder as its first app's icon
-- Layout: up to 6 columns and 8 rows per page; hide "+" and "Done" while editing
+- Layout: up to 6 columns and 8 rows per page; hide "+" and "Done" while editing; choose the page you land on after unlocking
 - Dock: hide it, background style, icon count (3–6)
-- Icon menu: Copy Bundle ID, Force Quit, Relaunch
+- Icon menu: Clear Badge, Copy Bundle ID, Force Quit, Relaunch
 - Icons: badges in the app's own color, download percentage, fade when idle, haptic on tap
 - Screenshots: skip the corner thumbnail
+- Hide paste alerts: the "Pasted from…" banner and the "Pasting from…" spinner
 
 **Lock Screen**
 - Hide the flashlight / camera buttons, "Swipe up to open" and the Control Center hint
@@ -40,7 +41,7 @@ PACKAGES = {
 - Card size, corners, spacing, position
 
 Settings live in Settings › xrkit; some options need a respring.""",
-        "rows": [("Version", "0.2.3"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.3.0"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
     },
     "zh": {
@@ -49,11 +50,12 @@ Settings live in Settings › xrkit; some options need a respring.""",
         "features": """**主屏幕**
 - 隐藏：底部横条、负一屏、App 资源库、页面圆点、底部搜索按钮、图标名称、通知角标
 - 文件夹：隐藏背景、文件夹图标显示第一个 App 的图标
-- 布局：每页最多 6 列、8 行；编辑时隐藏「+」和「完成」
+- 布局：每页最多 6 列、8 行；编辑时隐藏「+」和「完成」；解锁后进入的页面
 - Dock：隐藏、背景样式、图标数量（3～6 个）
-- 长按图标菜单：复制 Bundle ID、强制退出、重新打开
+- 长按图标菜单：清除角标、复制 Bundle ID、强制退出、重新打开
 - 图标：角标跟随 App 主色调、下载时显示百分比、静止时半透明、点按时震动
 - 截图：不显示左下角预览
+- 隐藏粘贴提示：「已从 xx 粘贴」横幅和「正在粘贴」转圈框
 
 **锁屏**
 - 隐藏手电筒 / 相机按钮、「上滑打开」、右上角控制中心提示条
@@ -72,10 +74,12 @@ Settings live in Settings › xrkit; some options need a respring.""",
 - 卡片大小、圆角、间距、上下位置
 
 设置在「设置 › xrkit」，部分选项需要注销才生效。""",
-        "rows": [("版本", "0.2.3"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.3.0"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues")],
     },
     "changelog": [
+        ("0.3.0", "- Page after unlock: the last page you were on, or a fixed page (1–5)\n- New Icons page in the settings; Home Screen is shorter\n- Icon menu: Clear Badge\n- Hide Paste Alerts: no \"Pasted from…\" banner, and no \"Pasting from…\" spinner when pasting from another device\n- \"Update\" on the About page opens xrkit in Sileo\n- Donate on the About page",
+                  "- 解锁后进入的页面：上次停留的页，或固定第 1～5 页\n- 设置新增「图标」页，主屏幕页更短了\n- 长按图标菜单：清除角标\n- 隐藏粘贴提示：不显示「已从 xx 粘贴」横幅，从其他设备粘贴时也不弹「正在粘贴」转圈框\n- 关于页「有新版」直接打开 Sileo 里的 xrkit\n- 关于页新增「捐赠」"),
         ("0.2.3", "- Fixed: after enabling More Controls, the new controls could be missing from Settings › Control Center because Settings kept running from before. The Respring button now also closes Settings\n- The More Controls description now says where to add them (Settings › Control Center › More Controls, tap +)",
                   "- 修复：打开「启用更多控件」后，「设置 › 控制中心」里可能看不到新控件（「设置」还是之前打开的那个）。现在「注销」按钮会顺便关掉「设置」\n- 「更多控件」的说明写清楚了添加位置（设置 › 控制中心 › 更多控制，点 ＋）"),
         ("0.2.2", "- New icon\n- Home Screen layout: up to 6 columns and 8 rows per page\n- Hide \"+\" and \"Done\" while editing the Home Screen\n- Icon menu: Copy Bundle ID, Force Quit, Relaunch\n- Haptic on tap\n- Memory usage on App Switcher cards",

@@ -5,17 +5,18 @@ body{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7
 .card{background:#fff;border-radius:12px;padding:12px 16px;margin-bottom:12px}h3{margin:12px 0 4px}ul{padding-left:20px;margin:4px 0}
 .head{display:flex;align-items:center;gap:12px}.head img{width:60px;height:60px;border-radius:13px}a{color:#6FB596}
 .shots{display:flex;gap:8px;overflow-x:auto}.shots img{width:30%;min-width:120px;border-radius:10px}</style></head><body>
-<div class="card head"><img src="icon.png" alt=""><div><b>xrkit</b> 0.2.3<br><small>All‑in‑one tweak for jailbroken iOS 17</small></div></div>
+<div class="card head"><img src="icon.png" alt=""><div><b>xrkit</b> 0.3.0<br><small>All‑in‑one tweak for jailbroken iOS 17</small></div></div>
 
 <div class="card"><p>All‑in‑one tweak for jailbroken iOS 17: Home Screen, Lock Screen, Control Center and the App Switcher, each change behind its own switch.</p><h3>Home Screen</h3>
 <ul>
 <li>Hide the home bar, Today view, App Library, page dots, Search button, icon labels, notification badges</li>
 <li>Folders: hide the background, or show the folder as its first app&#x27;s icon</li>
-<li>Layout: up to 6 columns and 8 rows per page; hide &quot;+&quot; and &quot;Done&quot; while editing</li>
+<li>Layout: up to 6 columns and 8 rows per page; hide &quot;+&quot; and &quot;Done&quot; while editing; choose the page you land on after unlocking</li>
 <li>Dock: hide it, background style, icon count (3–6)</li>
-<li>Icon menu: Copy Bundle ID, Force Quit, Relaunch</li>
+<li>Icon menu: Clear Badge, Copy Bundle ID, Force Quit, Relaunch</li>
 <li>Icons: badges in the app&#x27;s own color, download percentage, fade when idle, haptic on tap</li>
 <li>Screenshots: skip the corner thumbnail</li>
+<li>Hide paste alerts: the &quot;Pasted from…&quot; banner and the &quot;Pasting from…&quot; spinner</li>
 </ul>
 <h3>Lock Screen</h3>
 <ul>
@@ -42,11 +43,12 @@ body{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7
 <ul>
 <li>隐藏：底部横条、负一屏、App 资源库、页面圆点、底部搜索按钮、图标名称、通知角标</li>
 <li>文件夹：隐藏背景、文件夹图标显示第一个 App 的图标</li>
-<li>布局：每页最多 6 列、8 行；编辑时隐藏「+」和「完成」</li>
+<li>布局：每页最多 6 列、8 行；编辑时隐藏「+」和「完成」；解锁后进入的页面</li>
 <li>Dock：隐藏、背景样式、图标数量（3～6 个）</li>
-<li>长按图标菜单：复制 Bundle ID、强制退出、重新打开</li>
+<li>长按图标菜单：清除角标、复制 Bundle ID、强制退出、重新打开</li>
 <li>图标：角标跟随 App 主色调、下载时显示百分比、静止时半透明、点按时震动</li>
 <li>截图：不显示左下角预览</li>
+<li>隐藏粘贴提示：「已从 xx 粘贴」横幅和「正在粘贴」转圈框</li>
 </ul>
 <h3>锁屏</h3>
 <ul>
@@ -68,7 +70,21 @@ body{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7
 <li>卡片大小、圆角、间距、上下位置</li>
 </ul>
 <p>设置在「设置 › xrkit」，部分选项需要注销才生效。</p><p><b>只在 iOS 17.3.1 上测试过</b>，其他版本可能部分功能不生效。需要 <b>roothide</b> 越狱环境。设置页有中文和英文（关于 › 语言）。</p></div>
-<div class="card"><h3>Changelog · 更新日志</h3><h3>0.2.3</h3><ul>
+<div class="card"><h3>Changelog · 更新日志</h3><h3>0.3.0</h3><ul>
+<li>Page after unlock: the last page you were on, or a fixed page (1–5)</li>
+<li>New Icons page in the settings; Home Screen is shorter</li>
+<li>Icon menu: Clear Badge</li>
+<li>Hide Paste Alerts: no &quot;Pasted from…&quot; banner, and no &quot;Pasting from…&quot; spinner when pasting from another device</li>
+<li>&quot;Update&quot; on the About page opens xrkit in Sileo</li>
+<li>Donate on the About page</li>
+</ul><ul>
+<li>解锁后进入的页面：上次停留的页，或固定第 1～5 页</li>
+<li>设置新增「图标」页，主屏幕页更短了</li>
+<li>长按图标菜单：清除角标</li>
+<li>隐藏粘贴提示：不显示「已从 xx 粘贴」横幅，从其他设备粘贴时也不弹「正在粘贴」转圈框</li>
+<li>关于页「有新版」直接打开 Sileo 里的 xrkit</li>
+<li>关于页新增「捐赠」</li>
+</ul><h3>0.2.3</h3><ul>
 <li>Fixed: after enabling More Controls, the new controls could be missing from Settings › Control Center because Settings kept running from before. The Respring button now also closes Settings</li>
 <li>The More Controls description now says where to add them (Settings › Control Center › More Controls, tap +)</li>
 </ul><ul>
