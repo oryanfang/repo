@@ -256,6 +256,75 @@ The UI is in English, Chinese, Japanese and Russian.""",
         ("1.0", "First release.", "第一个版本。"),
     ],
 },
+"com.xyrith.xrlens": {
+    "name": "xrlens", "tint": "#0EA5B7", "icon": True,
+    "screenshots": [("en-home", "Home"), ("en-colors", "Colors"), ("en-night", "Night and Screen Off")],
+    "screenshots_zh": [("zh-home", "首页"), ("zh-colors", "颜色"), ("zh-night", "夜间与熄屏")],
+    "source": "https://github.com/oryanfang/xrlens",
+    "en": {
+        "intro": "A notification light inside the Dynamic Island for jailbroken iOS 17: a small light at the spot of the camera / microphone dot that slowly breathes in the app's color while you have unread notifications, and goes out once you've seen them.",
+        "note": "> **Only tested on iOS 17.3.1 (iPhone 15 Pro Max)**; other versions and models may not work. Requires a **roothide** jailbreak. The settings are in English and Chinese (About › Language).",
+        "features": """**The light**
+- Sits inside the Dynamic Island at the spot of the system privacy dot, drawn the same way the system draws that dot
+- Breathe, blink or steady, with adjustable speed, brightness and size
+- Several apps with unread notifications take turns, one color each
+- The home page shows what the light is doing and why, with buttons to mark all as read and to try it out
+
+**Colors**
+- By category: Messages, Social, Mail, Work, Shopping and Entertainment; apps are sorted by their App Store category, and categories can be added, renamed, recolored or deleted
+- By app: the color is taken from each app's icon, and any of them can be changed
+- Greens and oranges close to the camera / microphone indicators are blocked by default
+
+**When to light**
+- Only for the apps you choose, or for all of them; opening an app counts as reading
+- Pause during Focus
+- Charging, full and low battery lights, shown only when nothing is unread
+- Steps aside while the camera or microphone is in use or the Dynamic Island shows a timer, music and the like; dims to half after 30 minutes unseen
+
+**Night and screen off**
+- Scheduled off hours
+- Screen-off light (beta): with Always On Display off, keeps only the light visible after the screen turns off while something is unread
+
+**Privacy:** xrlens only notes which app a notification came from, never its content. Nothing leaves the phone except the About page checking GitHub for a new version.
+
+Settings live in Settings › xrlens.""",
+        "rows": [("Version", "0.1.0"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "buttons": [("Source Code", ""), ("Report an Issue", "/issues"), ("Donate (WeChat)", "/blob/main/docs/wechat-reward.jpg")],
+    },
+    "zh": {
+        "intro": "iOS 17 越狱的灵动岛通知灯：灵动岛里、系统摄像头 / 麦克风指示点的位置有一颗小灯，有未读通知时按应用的颜色缓慢呼吸，看过就熄灭。",
+        "note": "> **只在 iOS 17.3.1（iPhone 15 Pro Max）上测试过**，其他版本和机型可能不可用。需要 **roothide** 越狱环境。设置页有中文和英文（关于 › 语言）。",
+        "features": """**灯**
+- 位于灵动岛内系统隐私指示点的位置，显示方式和系统画那颗点相同
+- 呼吸、闪烁、常亮三种模式，速度、亮度、大小可调
+- 多个应用有未读时轮流显示，每个应用一种颜色
+- 首页显示灯现在的状态和原因，可以一键全部标为已读，也可以测试一下
+
+**颜色**
+- 按分类：默认有信息、社交、邮件、工作、购物、娱乐六类，应用按 App Store 分类自动归类；分类可以添加、改名、改色、删除
+- 按应用：颜色从应用图标识别，每个都可以改
+- 和系统摄像头 / 麦克风指示灯相近的绿色、橙色默认不能选
+
+**亮灯时机**
+- 只对选中的应用亮灯，或对所有应用亮灯；打开应用即视为已读
+- 专注模式下暂停
+- 充电、充满、低电量提示，只在没有未读通知时显示
+- 摄像头或麦克风使用中、灵动岛显示计时器、音乐等内容时暂时隐藏；超过 30 分钟未查看，亮度减半
+
+**夜间与熄屏**
+- 定时关闭
+- 熄屏显示（测试版）：未开启「全天候显示」时，如有未读通知，屏幕关闭后只显示灵动岛里的灯
+
+**隐私：** xrlens 只记录通知来自哪个应用，从不读取通知内容。除了关于页到 GitHub 检查新版本，不联网。
+
+设置在「设置 › xrlens」。""",
+        "rows": [("版本", "0.1.0"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "buttons": [("源代码", ""), ("反馈问题", "/issues"), ("赞赏作者（微信）", "/blob/main/docs/wechat-reward.jpg")],
+    },
+    "changelog": [
+        ("0.1.0", "First release.", "第一个版本。"),
+    ],
+},
 }
 
 

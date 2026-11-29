@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>xrlens</title><style>
+body{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7;color:#111}
+@media(prefers-color-scheme:dark){body{background:#000;color:#eee}.card{background:#1c1c1e!important}}
+.card{background:#fff;border-radius:12px;padding:12px 16px;margin-bottom:12px}h3{margin:12px 0 4px}ul{padding-left:20px;margin:4px 0}
+.head{display:flex;align-items:center;gap:12px}.head img{width:60px;height:60px;border-radius:13px}a{color:#0EA5B7}
+.shots{display:flex;gap:8px;overflow-x:auto}.shots img{width:30%;min-width:120px;border-radius:10px}</style></head><body>
+<div class="card head"><img src="icon.png" alt=""><div><b>xrlens</b> 0.1.0<br><small>A notification light inside the Dynamic Island for jailbroken iOS 17</small></div></div>
+<div class="card shots"><img src="en-home.png" alt="Home"><img src="en-colors.png" alt="Colors"><img src="en-night.png" alt="Night and Screen Off"></div>
+<div class="card"><p>A notification light inside the Dynamic Island for jailbroken iOS 17: a small light at the spot of the camera / microphone dot that slowly breathes in the app&#x27;s color while you have unread notifications, and goes out once you&#x27;ve seen them.</p><h3>The light</h3>
+<ul>
+<li>Sits inside the Dynamic Island at the spot of the system privacy dot, drawn the same way the system draws that dot</li>
+<li>Breathe, blink or steady, with adjustable speed, brightness and size</li>
+<li>Several apps with unread notifications take turns, one color each</li>
+<li>The home page shows what the light is doing and why, with buttons to mark all as read and to try it out</li>
+</ul>
+<h3>Colors</h3>
+<ul>
+<li>By category: Messages, Social, Mail, Work, Shopping and Entertainment; apps are sorted by their App Store category, and categories can be added, renamed, recolored or deleted</li>
+<li>By app: the color is taken from each app&#x27;s icon, and any of them can be changed</li>
+<li>Greens and oranges close to the camera / microphone indicators are blocked by default</li>
+</ul>
+<h3>When to light</h3>
+<ul>
+<li>Only for the apps you choose, or for all of them; opening an app counts as reading</li>
+<li>Pause during Focus</li>
+<li>Charging, full and low battery lights, shown only when nothing is unread</li>
+<li>Steps aside while the camera or microphone is in use or the Dynamic Island shows a timer, music and the like; dims to half after 30 minutes unseen</li>
+</ul>
+<h3>Night and screen off</h3>
+<ul>
+<li>Scheduled off hours</li>
+<li>Screen-off light (beta): with Always On Display off, keeps only the light visible after the screen turns off while something is unread</li>
+</ul>
+<p><b>Privacy:</b> xrlens only notes which app a notification came from, never its content. Nothing leaves the phone except the About page checking GitHub for a new version.</p>
+<p>Settings live in Settings › xrlens.</p></div>
+<div class="card"><p><b>Only tested on iOS 17.3.1 (iPhone 15 Pro Max)</b>; other versions and models may not work. Requires a <b>roothide</b> jailbreak. The settings are in English and Chinese (About › Language).</p></div>
+<div class="card"><h3>中文</h3><p>iOS 17 越狱的灵动岛通知灯：灵动岛里、系统摄像头 / 麦克风指示点的位置有一颗小灯，有未读通知时按应用的颜色缓慢呼吸，看过就熄灭。</p><h3>灯</h3>
+<ul>
+<li>位于灵动岛内系统隐私指示点的位置，显示方式和系统画那颗点相同</li>
+<li>呼吸、闪烁、常亮三种模式，速度、亮度、大小可调</li>
+<li>多个应用有未读时轮流显示，每个应用一种颜色</li>
+<li>首页显示灯现在的状态和原因，可以一键全部标为已读，也可以测试一下</li>
+</ul>
+<h3>颜色</h3>
+<ul>
+<li>按分类：默认有信息、社交、邮件、工作、购物、娱乐六类，应用按 App Store 分类自动归类；分类可以添加、改名、改色、删除</li>
+<li>按应用：颜色从应用图标识别，每个都可以改</li>
+<li>和系统摄像头 / 麦克风指示灯相近的绿色、橙色默认不能选</li>
+</ul>
+<h3>亮灯时机</h3>
+<ul>
+<li>只对选中的应用亮灯，或对所有应用亮灯；打开应用即视为已读</li>
+<li>专注模式下暂停</li>
+<li>充电、充满、低电量提示，只在没有未读通知时显示</li>
+<li>摄像头或麦克风使用中、灵动岛显示计时器、音乐等内容时暂时隐藏；超过 30 分钟未查看，亮度减半</li>
+</ul>
+<h3>夜间与熄屏</h3>
+<ul>
+<li>定时关闭</li>
+<li>熄屏显示（测试版）：未开启「全天候显示」时，如有未读通知，屏幕关闭后只显示灵动岛里的灯</li>
+</ul>
+<p><b>隐私：</b> xrlens 只记录通知来自哪个应用，从不读取通知内容。除了关于页到 GitHub 检查新版本，不联网。</p>
+<p>设置在「设置 › xrlens」。</p><p><b>只在 iOS 17.3.1（iPhone 15 Pro Max）上测试过</b>，其他版本和机型可能不可用。需要 <b>roothide</b> 越狱环境。设置页有中文和英文（关于 › 语言）。</p></div>
+<div class="card"><h3>Changelog · 更新日志</h3><h3>0.1.0</h3><p>First release.</p><p>第一个版本。</p></div>
+<div class="card"><a href="https://github.com/oryanfang/xrlens">Source Code · 源代码</a> · <a href="https://github.com/oryanfang/xrlens/issues">Report an Issue · 反馈问题</a></div>
+</body></html>

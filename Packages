@@ -207,6 +207,25 @@ Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/icon.png
 Name: xrkit
 Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/depiction.json
 
+Package: com.xyrith.xrlens
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Installed-Size: 752
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.xyrith.xrlens_0.1.0_iphoneos-arm64e.deb
+Size: 123780
+MD5sum: 31c753553c4d160483b776b48aa85efa
+SHA1: f77801a8a58ccf12b8092641f1243d7920cafcca
+SHA256: 77e503eff43e1ef6c6c9b5cc3c5d6043f2d5e991eb9966602db5c4ac93115550
+Section: Tweaks
+Description: A notification light inside the Dynamic Island. Only tested on iOS 17.3.1; requires a roothide jailbreak.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrlens/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrlens/icon.png
+Name: xrlens
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrlens/depiction.json
+
 Package: com.xyrith.xrsh
 Version: 1.1
 Architecture: iphoneos-arm64e
