@@ -5,7 +5,7 @@ body{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7
 .card{background:#fff;border-radius:12px;padding:12px 16px;margin-bottom:12px}h3{margin:12px 0 4px}ul{padding-left:20px;margin:4px 0}
 .head{display:flex;align-items:center;gap:12px}.head img{width:60px;height:60px;border-radius:13px}a{color:#6FB596}
 .shots{display:flex;gap:8px;overflow-x:auto}.shots img{width:30%;min-width:120px;border-radius:10px}</style></head><body>
-<div class="card head"><img src="icon.png" alt=""><div><b>xrkit</b> 0.3.0<br><small>All‑in‑one tweak for jailbroken iOS 17</small></div></div>
+<div class="card head"><img src="icon.png" alt=""><div><b>xrkit</b> 0.3.1<br><small>All‑in‑one tweak for jailbroken iOS 17</small></div></div>
 
 <div class="card"><p>All‑in‑one tweak for jailbroken iOS 17: Home Screen, Lock Screen, Control Center and the App Switcher, each change behind its own switch.</p><h3>Home Screen</h3>
 <ul>
@@ -70,7 +70,13 @@ body{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7
 <li>卡片大小、圆角、间距、上下位置</li>
 </ul>
 <p>设置在「设置 › xrkit」，部分选项需要注销才生效。</p><p><b>只在 iOS 17.3.1 上测试过</b>，其他版本可能部分功能不生效。需要 <b>roothide</b> 越狱环境。设置页有中文和英文（关于 › 语言）。</p></div>
-<div class="card"><h3>Changelog · 更新日志</h3><h3>0.3.0</h3><ul>
+<div class="card"><h3>Changelog · 更新日志</h3><h3>0.3.1</h3><ul>
+<li>Fixed: with Clear Badge on, long-pressing an app that has a badge crashed SpringBoard (could enter Safe Mode)</li>
+<li>Fixed: Keep Awake in Control Center didn&#x27;t stop the screen from dimming and auto-locking. It turns off again after a respring</li>
+</ul><ul>
+<li>修复：打开「清除角标」后，长按带角标的 App 会让 SpringBoard 崩溃（可能进入安全模式）</li>
+<li>修复：控制中心「屏幕常亮」打开后仍会变暗、自动锁屏；注销后会自动关闭</li>
+</ul><h3>0.3.0</h3><ul>
 <li>Page after unlock: the last page you were on, or a fixed page (1–5)</li>
 <li>New Icons page in the settings; Home Screen is shorter</li>
 <li>Icon menu: Clear Badge</li>

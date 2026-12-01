@@ -41,7 +41,7 @@ PACKAGES = {
 - Card size, corners, spacing, position
 
 Settings live in Settings › xrkit; some options need a respring.""",
-        "rows": [("Version", "0.3.0"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.3.1"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
     },
     "zh": {
@@ -74,10 +74,12 @@ Settings live in Settings › xrkit; some options need a respring.""",
 - 卡片大小、圆角、间距、上下位置
 
 设置在「设置 › xrkit」，部分选项需要注销才生效。""",
-        "rows": [("版本", "0.3.0"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.3.1"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues")],
     },
     "changelog": [
+        ("0.3.1", "- Fixed: with Clear Badge on, long-pressing an app that has a badge crashed SpringBoard (could enter Safe Mode)\n- Fixed: Keep Awake in Control Center didn't stop the screen from dimming and auto-locking. It turns off again after a respring",
+                  "- 修复：打开「清除角标」后，长按带角标的 App 会让 SpringBoard 崩溃（可能进入安全模式）\n- 修复：控制中心「屏幕常亮」打开后仍会变暗、自动锁屏；注销后会自动关闭"),
         ("0.3.0", "- Page after unlock: the last page you were on, or a fixed page (1–5)\n- New Icons page in the settings; Home Screen is shorter\n- Icon menu: Clear Badge\n- Hide Paste Alerts: no \"Pasted from…\" banner, and no \"Pasting from…\" spinner when pasting from another device\n- \"Update\" on the About page opens xrkit in Sileo\n- Donate on the About page",
                   "- 解锁后进入的页面：上次停留的页，或固定第 1～5 页\n- 设置新增「图标」页，主屏幕页更短了\n- 长按图标菜单：清除角标\n- 隐藏粘贴提示：不显示「已从 xx 粘贴」横幅，从其他设备粘贴时也不弹「正在粘贴」转圈框\n- 关于页「有新版」直接打开 Sileo 里的 xrkit\n- 关于页新增「捐赠」"),
         ("0.2.3", "- Fixed: after enabling More Controls, the new controls could be missing from Settings › Control Center because Settings kept running from before. The Respring button now also closes Settings\n- The More Controls description now says where to add them (Settings › Control Center › More Controls, tap +)",
