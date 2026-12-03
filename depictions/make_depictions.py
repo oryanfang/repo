@@ -289,12 +289,12 @@ The UI is in English, Chinese, Japanese and Russian.""",
 
 **Night and screen off**
 - Scheduled off hours
-- Screen-off light (beta): with Always On Display off, keeps only the light visible after the screen turns off while something is unread
+- Screen-off light (beta): with Always On Display off, keeps only the light visible after the screen turns off while something is unread; breathes for 8 seconds, 1 minute, 5 minutes or always; optionally stays steady afterwards and shows in Low Power Mode too
 
 **Privacy:** xrlens only notes which app a notification came from, never its content. Nothing leaves the phone except the About page checking GitHub for a new version.
 
 Settings live in Settings › xrlens.""",
-        "rows": [("Version", "0.1.0"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.2.1"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues"), ("Donate (WeChat)", "/blob/main/docs/wechat-reward.jpg")],
     },
     "zh": {
@@ -319,15 +319,17 @@ Settings live in Settings › xrlens.""",
 
 **夜间与熄屏**
 - 定时关闭
-- 熄屏显示（测试版）：未开启「全天候显示」时，如有未读通知，屏幕关闭后只显示灵动岛里的灯
+- 熄屏显示（测试版）：未开启「全天候显示」时，如有未读通知，屏幕关闭后只显示灵动岛里的灯；呼吸 8 秒、1 分、5 分或一直，可选呼吸结束后常亮、低电量模式下也显示
 
 **隐私：** xrlens 只记录通知来自哪个应用，从不读取通知内容。除了关于页到 GitHub 检查新版本，不联网。
 
 设置在「设置 › xrlens」。""",
-        "rows": [("版本", "0.1.0"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.2.1"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues"), ("赞赏作者（微信）", "/blob/main/docs/wechat-reward.jpg")],
     },
     "changelog": [
+        ("0.2.1", "New screen-off switches, both off by default: Show in Low Power Mode, and Stay On After Breathing (when off, the light turns off and the screen goes fully dark after breathing; turn it on to keep the steady light from 0.1.0). Fixed: breathing stopped after about 8 seconds with 1 Min / 5 Min / Always; no light in Low Power Mode with no explanation; the home bar, and the lock icon and gray outline in the Dynamic Island, still showing while the screen-off light was on.",
+                  "熄屏显示新增两个开关，默认都关闭：「低电量模式下也显示」，以及「呼吸结束后常亮」（关闭时呼吸结束后提示灯熄灭、屏幕完全变黑；想保留 0.1.0 的常亮效果请打开）。修复：熄屏呼吸选「1 分」「5 分」「一直」时约 8 秒就停止；低电量模式下不亮也没有说明；熄屏显示时底部白条、灵动岛里的锁图标和灰色描边仍然可见。"),
         ("0.1.0", "First release.", "第一个版本。"),
     ],
 },

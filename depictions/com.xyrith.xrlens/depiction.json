@@ -32,7 +32,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "**The light**\n- Sits inside the Dynamic Island at the spot of the system privacy dot, drawn the same way the system draws that dot\n- Breathe, blink or steady, with adjustable speed, brightness and size\n- Several apps with unread notifications take turns, one color each\n- The home page shows what the light is doing and why, with buttons to mark all as read and to try it out\n\n**Colors**\n- By category: Messages, Social, Mail, Work, Shopping and Entertainment; apps are sorted by their App Store category, and categories can be added, renamed, recolored or deleted\n- By app: the color is taken from each app's icon, and any of them can be changed\n- Greens and oranges close to the camera / microphone indicators are blocked by default\n\n**When to light**\n- Only for the apps you choose, or for all of them; opening an app counts as reading\n- Pause during Focus\n- Charging, full and low battery lights, shown only when nothing is unread\n- Steps aside while the camera or microphone is in use or the Dynamic Island shows a timer, music and the like; dims to half after 30 minutes unseen\n\n**Night and screen off**\n- Scheduled off hours\n- Screen-off light (beta): with Always On Display off, keeps only the light visible after the screen turns off while something is unread\n\n**Privacy:** xrlens only notes which app a notification came from, never its content. Nothing leaves the phone except the About page checking GitHub for a new version.\n\nSettings live in Settings › xrlens."
+     "markdown": "**The light**\n- Sits inside the Dynamic Island at the spot of the system privacy dot, drawn the same way the system draws that dot\n- Breathe, blink or steady, with adjustable speed, brightness and size\n- Several apps with unread notifications take turns, one color each\n- The home page shows what the light is doing and why, with buttons to mark all as read and to try it out\n\n**Colors**\n- By category: Messages, Social, Mail, Work, Shopping and Entertainment; apps are sorted by their App Store category, and categories can be added, renamed, recolored or deleted\n- By app: the color is taken from each app's icon, and any of them can be changed\n- Greens and oranges close to the camera / microphone indicators are blocked by default\n\n**When to light**\n- Only for the apps you choose, or for all of them; opening an app counts as reading\n- Pause during Focus\n- Charging, full and low battery lights, shown only when nothing is unread\n- Steps aside while the camera or microphone is in use or the Dynamic Island shows a timer, music and the like; dims to half after 30 minutes unseen\n\n**Night and screen off**\n- Scheduled off hours\n- Screen-off light (beta): with Always On Display off, keeps only the light visible after the screen turns off while something is unread; breathes for 8 seconds, 1 minute, 5 minutes or always; optionally stays steady afterwards and shows in Low Power Mode too\n\n**Privacy:** xrlens only notes which app a notification came from, never its content. Nothing leaves the phone except the About page checking GitHub for a new version.\n\nSettings live in Settings › xrlens."
     },
     {
      "class": "DepictionSeparatorView"
@@ -47,7 +47,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "0.1.0"
+     "text": "0.2.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -110,7 +110,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "**灯**\n- 位于灵动岛内系统隐私指示点的位置，显示方式和系统画那颗点相同\n- 呼吸、闪烁、常亮三种模式，速度、亮度、大小可调\n- 多个应用有未读时轮流显示，每个应用一种颜色\n- 首页显示灯现在的状态和原因，可以一键全部标为已读，也可以测试一下\n\n**颜色**\n- 按分类：默认有信息、社交、邮件、工作、购物、娱乐六类，应用按 App Store 分类自动归类；分类可以添加、改名、改色、删除\n- 按应用：颜色从应用图标识别，每个都可以改\n- 和系统摄像头 / 麦克风指示灯相近的绿色、橙色默认不能选\n\n**亮灯时机**\n- 只对选中的应用亮灯，或对所有应用亮灯；打开应用即视为已读\n- 专注模式下暂停\n- 充电、充满、低电量提示，只在没有未读通知时显示\n- 摄像头或麦克风使用中、灵动岛显示计时器、音乐等内容时暂时隐藏；超过 30 分钟未查看，亮度减半\n\n**夜间与熄屏**\n- 定时关闭\n- 熄屏显示（测试版）：未开启「全天候显示」时，如有未读通知，屏幕关闭后只显示灵动岛里的灯\n\n**隐私：** xrlens 只记录通知来自哪个应用，从不读取通知内容。除了关于页到 GitHub 检查新版本，不联网。\n\n设置在「设置 › xrlens」。"
+     "markdown": "**灯**\n- 位于灵动岛内系统隐私指示点的位置，显示方式和系统画那颗点相同\n- 呼吸、闪烁、常亮三种模式，速度、亮度、大小可调\n- 多个应用有未读时轮流显示，每个应用一种颜色\n- 首页显示灯现在的状态和原因，可以一键全部标为已读，也可以测试一下\n\n**颜色**\n- 按分类：默认有信息、社交、邮件、工作、购物、娱乐六类，应用按 App Store 分类自动归类；分类可以添加、改名、改色、删除\n- 按应用：颜色从应用图标识别，每个都可以改\n- 和系统摄像头 / 麦克风指示灯相近的绿色、橙色默认不能选\n\n**亮灯时机**\n- 只对选中的应用亮灯，或对所有应用亮灯；打开应用即视为已读\n- 专注模式下暂停\n- 充电、充满、低电量提示，只在没有未读通知时显示\n- 摄像头或麦克风使用中、灵动岛显示计时器、音乐等内容时暂时隐藏；超过 30 分钟未查看，亮度减半\n\n**夜间与熄屏**\n- 定时关闭\n- 熄屏显示（测试版）：未开启「全天候显示」时，如有未读通知，屏幕关闭后只显示灵动岛里的灯；呼吸 8 秒、1 分、5 分或一直，可选呼吸结束后常亮、低电量模式下也显示\n\n**隐私：** xrlens 只记录通知来自哪个应用，从不读取通知内容。除了关于页到 GitHub 检查新版本，不联网。\n\n设置在「设置 › xrlens」。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -125,7 +125,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "0.1.0"
+     "text": "0.2.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -163,6 +163,15 @@
    "tabname": "Changelog",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.2.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "New screen-off switches, both off by default: Show in Low Power Mode, and Stay On After Breathing (when off, the light turns off and the screen goes fully dark after breathing; turn it on to keep the steady light from 0.1.0). Fixed: breathing stopped after about 8 seconds with 1 Min / 5 Min / Always; no light in Low Power Mode with no explanation; the home bar, and the lock icon and gray outline in the Dynamic Island, still showing while the screen-off light was on.\n\n熄屏显示新增两个开关，默认都关闭：「低电量模式下也显示」，以及「呼吸结束后常亮」（关闭时呼吸结束后提示灯熄灭、屏幕完全变黑；想保留 0.1.0 的常亮效果请打开）。修复：熄屏呼吸选「1 分」「5 分」「一直」时约 8 秒就停止；低电量模式下不亮也没有说明；熄屏显示时底部白条、灵动岛里的锁图标和灰色描边仍然可见。"
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "0.1.0",
