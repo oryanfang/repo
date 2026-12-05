@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: xyrith 的插件和工具（xrkit、xrsh）
-Date: Thu, 03 Dec 2026 19:10:58 UTC
+Date: Sat, 05 Dec 2026 13:39:09 UTC
 MD5Sum:
- 072fff8e0010e776abdfa10605530f04 15437 Packages
- 7cc55c81143f55159af09b9d3bfc9e41 3161 Packages.bz2
- 3dca3c741b9eb3a560cf694425511aa1 2885 Packages.gz
- fa81586c772501548d32d824545339f1 2640 Packages.xz
- 471cc1d52990f1ae4574b32cffb847b2 2644 Packages.zst
+ 642a92e83d0e5c1324ea9d7d39baf5d0 16287 Packages
+ 3676c0634444fbf5577b3ac85fc135f9 3234 Packages.bz2
+ 1e64ff8c8c194421022b042a4e22d236 2988 Packages.gz
+ 6ee733993c09c9d8b4d1944887aaf56a 2728 Packages.xz
+ b389ec319c88179158e23a795ec086b1 2731 Packages.zst
 SHA256:
- 75c2160f983428cddd7c80fad266cab340f0076c5ea53ddfa516884ed0192d8d 15437 Packages
- faac98192940f7e505617ca1e717a29d6c1eba15c576fa67febefa1a2ca24ada 3161 Packages.bz2
- 92364d6def4023fcccd156cb2dc58d550fe29e8454b0b63dbf79a6a249f3a0d1 2885 Packages.gz
- 1ba06225b532016a4a4b1c693b3f8a37511b551a15b1f625ee975f645df973a9 2640 Packages.xz
- 5ff2d52f67351bfea1a2701358b8a00daf1810c71eab8a0957a8b9d917e90220 2644 Packages.zst
+ 36c22e86ec2600c40ade315f8498125ea269ff192fa2de5c2b036b30aba6eebd 16287 Packages
+ 75ba690c8aed04d70a4b8e36faca035ad642470df50aa159d823ea2da29ecce3 3234 Packages.bz2
+ 985aeb13c5fe54f0a68070a642d8ae568f008e6f685bcd412afaf8cf097de8c7 2988 Packages.gz
+ 995dc5e2ab05fdf74613efce4e73f138ecb8f6b06df26daadb19bd15762ff7bd 2728 Packages.xz
+ 76896ac6b819bf615e6a5a67c187fc28b43efa50803982bef4eb8c6285ef053c 2731 Packages.zst

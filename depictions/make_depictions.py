@@ -41,7 +41,7 @@ PACKAGES = {
 - Card size, corners, spacing, position
 
 Settings live in Settings › xrkit; some options need a respring.""",
-        "rows": [("Version", "0.3.1"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.3.2"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
     },
     "zh": {
@@ -74,10 +74,12 @@ Settings live in Settings › xrkit; some options need a respring.""",
 - 卡片大小、圆角、间距、上下位置
 
 设置在「设置 › xrkit」，部分选项需要注销才生效。""",
-        "rows": [("版本", "0.3.1"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.3.2"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues")],
     },
     "changelog": [
+        ("0.3.2", "- Fixed: the Personal Hotspot control in Control Center lit up but didn't actually turn on the hotspot. It now works like the system's hotspot button and shows the real state\n- Fixed: with Pull Down to Clear on, swiping down from the top-right corner or the Dynamic Island inside an app could close the app. Card gestures now only work while the app switcher is open",
+                  "- 修复：控制中心「个人热点」按钮亮了，热点却没有真正打开。现在和系统热点按钮走同一套开关，按钮显示实际状态\n- 修复：开着「下拉清除全部」时，在 App 里从右上角或灵动岛往下滑可能把 App 关掉。现在卡片手势只在多任务界面打开时生效"),
         ("0.3.1", "- Fixed: with Clear Badge on, long-pressing an app that has a badge crashed SpringBoard (could enter Safe Mode)\n- Fixed: Keep Awake in Control Center didn't stop the screen from dimming and auto-locking. It turns off again after a respring",
                   "- 修复：打开「清除角标」后，长按带角标的 App 会让 SpringBoard 崩溃（可能进入安全模式）\n- 修复：控制中心「屏幕常亮」打开后仍会变暗、自动锁屏；注销后会自动关闭"),
         ("0.3.0", "- Page after unlock: the last page you were on, or a fixed page (1–5)\n- New Icons page in the settings; Home Screen is shorter\n- Icon menu: Clear Badge\n- Hide Paste Alerts: no \"Pasted from…\" banner, and no \"Pasting from…\" spinner when pasting from another device\n- \"Update\" on the About page opens xrkit in Sileo\n- Donate on the About page",

@@ -28,7 +28,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "0.3.1"
+     "text": "0.3.2"
     },
     {
      "class": "DepictionTableTextView",
@@ -82,7 +82,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "0.3.1"
+     "text": "0.3.2"
     },
     {
      "class": "DepictionTableTextView",
@@ -115,6 +115,15 @@
    "tabname": "Changelog",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.3.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Fixed: the Personal Hotspot control in Control Center lit up but didn't actually turn on the hotspot. It now works like the system's hotspot button and shows the real state\n- Fixed: with Pull Down to Clear on, swiping down from the top-right corner or the Dynamic Island inside an app could close the app. Card gestures now only work while the app switcher is open\n\n- 修复：控制中心「个人热点」按钮亮了，热点却没有真正打开。现在和系统热点按钮走同一套开关，按钮显示实际状态\n- 修复：开着「下拉清除全部」时，在 App 里从右上角或灵动岛往下滑可能把 App 关掉。现在卡片手势只在多任务界面打开时生效"
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "0.3.1",
