@@ -335,6 +335,65 @@ Settings live in Settings › xrlens.""",
         ("0.1.0", "First release.", "第一个版本。"),
     ],
 },
+"com.xyrith.xrxichuang": {
+    "name": "西窗", "tint": "#C08A4E", "icon": True,
+    "screenshots": [("en-day", "Day"), ("en-night", "Night")],
+    "screenshots_zh": [("zh-day", "白天"), ("zh-night", "夜里")],
+    "source": "https://github.com/oryanfang/xrxichuang",
+    "en": {
+        "intro": "Weather, sunlight and moonlight on your home screen. Icon shadows and a thin bright edge follow the sun and moon of a city you choose, and when it rains outside, it rains on your home screen.",
+        "note": "> **Only tested on iOS 17.3.1 (iPhone 15 Pro Max)**; other versions and models may not work. Requires a **roothide** jailbreak. In Chinese and English.",
+        "features": """**Light**
+- The direction and length of shadows and bright edges are calculated from the real position of the sun and moon, and look different in clear, partly cloudy and overcast weather
+- Adjust how dark the shadows are, hold the light at a fixed time, or add warm light around sunrise and sunset (off by default)
+- The home screen dims after dark, by an amount you choose
+- The 西窗 icon shows your wallpaper through it, like a folder, and its light changes too
+
+**Weather**
+- Rain, snow, fog and thunderstorms follow the real weather in your city. Light, moderate and heavy rain each look different
+- Droplets stay after rain, dry slowly, and can be wiped away with a finger. You choose how long they last
+- Every effect can be turned off, and so can following the weather
+
+**Preview**
+- See each kind of weather on a small home screen, and drag the timeline to watch the light from morning to night
+
+**Photosensitivity:** thunderstorms include brief changes in brightness. You can turn this off in About.
+
+**Battery:** moving weather such as rain, snow and fog uses noticeably more power. It only moves while you are looking at the home screen, and pauses in Low Power Mode by default.
+
+**Privacy:** nothing is collected. Weather comes from Apple, which receives the coordinates of the chosen city. GitHub is contacted only when you check for updates.""",
+        "rows": [("Version", "1.0"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "buttons": [("Source Code", ""), ("Report an Issue", "/issues"), ("Donate (WeChat)", "/blob/main/docs/wechat-reward.jpg")],
+    },
+    "zh": {
+        "intro": "让桌面有天气、日光和月光。图标的影子和一道细细的亮边，跟着你选的那座城市的太阳和月亮慢慢移动；外面下雨，桌面也下雨。",
+        "note": "> **只在 iOS 17.3.1（iPhone 15 Pro Max）上测试过**，其他版本和机型可能不可用。需要 **roothide** 越狱环境。界面有中文和英文。",
+        "features": """**光影**
+- 影子和亮边的方向、长短由太阳和月亮的真实位置算出，晴天、多云、阴天各不相同
+- 影子深浅可调；可以把光影固定在某个时刻；日出日落时可以加一片暖光（默认关闭）
+- 天黑后自动调暗桌面，程度可调
+- 西窗自己的图标像文件夹一样透出壁纸，光影跟着变化
+
+**天气**
+- 雨、雪、雾、雷雨跟随所选城市的真实天气。小雨、中雨、大雨各有各的样子
+- 雨后留下水珠，会慢慢变干，也可以用手指擦掉。停留多久可以选
+- 每一种都能单独关闭，也可以不跟随天气
+
+**预览**
+- 在一个小桌面上看各种天气，拖动时间轴看从早到晚的光
+
+**光敏提示：** 雷雨天气包含短暂的亮度变化，光敏患者可在「关于」中关闭。
+
+**耗电：** 雨、雪、雾这类会动的天气明显更耗电。只在看着桌面时才动，低电量模式下默认暂停。
+
+**隐私：** 不收集任何信息。天气来自 Apple，请求时会发送所选城市的坐标；只有检查更新时才访问 GitHub。""",
+        "rows": [("版本", "1.0"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "buttons": [("源代码", ""), ("反馈问题", "/issues"), ("赞赏作者（微信）", "/blob/main/docs/wechat-reward.jpg")],
+    },
+    "changelog": [
+        ("1.0", "Winter Solstice. First public release, made on the day of the year with the longest shadows.", "冬至。第一个公开版本，定在一年里影子最长的这一天。"),
+    ],
+},
 }
 
 

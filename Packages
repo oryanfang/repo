@@ -338,3 +338,22 @@ Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/icon.png
 Name: xrsh
 Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/depiction.json
 
+Package: com.xyrith.xrxichuang
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Installed-Size: 3308
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: debs/com.xyrith.xrxichuang_1.0_iphoneos-arm64e.deb
+Size: 1806956
+MD5sum: a5bda985aeb8bf2e5ba51a64c56774e4
+SHA1: b6602ee4ca5a2fd52f751b6c5e5ce064dd79ac9e
+SHA256: 22748ed73f99e27eb4a86e300aa6ac4bd0a940e83872eb32ff36059868d183d9
+Section: Tweaks
+Description: Weather, sunlight and moonlight on your home screen. Only tested on iOS 17.3.1; requires a roothide jailbreak.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrxichuang/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrxichuang/icon.png
+Name: 西窗
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrxichuang/depiction.json
+
