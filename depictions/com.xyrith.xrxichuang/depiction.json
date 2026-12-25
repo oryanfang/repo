@@ -43,7 +43,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "1.2.2"
+     "text": "1.2.3"
     },
     {
      "class": "DepictionTableTextView",
@@ -122,7 +122,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "1.2.2"
+     "text": "1.2.3"
     },
     {
      "class": "DepictionTableTextView",
@@ -165,6 +165,15 @@
    "tabname": "Changelog",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.2.3",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: SpringBoard could crash into safe mode when opening an app or returning to the Home Screen. Water drops after rain now follow the page as you swipe, instead of showing the previous page for a moment. Fixed: some water drops did not match the color behind them.\n\n修复：打开 App 或返回桌面时，可能崩溃进入安全模式。雨后水珠里的图标会跟着翻页一起移动，不再先停在上一页。修复：部分雨后水珠的颜色和背景对不上。"
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "1.2.2",

@@ -413,7 +413,7 @@ Settings live in Settings › xrlens.""",
 **Battery:** moving weather such as rain, snow and fog uses noticeably more power. It only moves while you are looking at the home screen, and pauses in Low Power Mode by default.
 
 **Privacy:** nothing is collected. Weather comes from Apple, which receives the coordinates of the chosen city. Location is used once, only when you tap Use My Current Location; the rounded coordinates are sent to Apple to look up the place name. GitHub is contacted only when you check for updates.""",
-        "rows": [("Version", "1.2.2"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "1.2.3"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues"), ("Donate (WeChat)", "/blob/main/docs/wechat-reward.jpg")],
     },
     "zh": {
@@ -438,10 +438,11 @@ Settings live in Settings › xrlens.""",
 **耗电：** 雨、雪、雾这类会动的天气明显更耗电。只在看着桌面时才动，低电量模式下默认暂停。
 
 **隐私：** 不收集任何信息。天气来自 Apple，请求时会发送所选城市的坐标；只有点「用我现在的位置」才定位一次，查地名时把取整后的坐标发给 Apple；只有检查更新时才访问 GitHub。""",
-        "rows": [("版本", "1.2.2"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "1.2.3"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues"), ("赞赏作者（微信）", "/blob/main/docs/wechat-reward.jpg")],
     },
     "changelog": [
+        ("1.2.3", "Fixed: SpringBoard could crash into safe mode when opening an app or returning to the Home Screen. Water drops after rain now follow the page as you swipe, instead of showing the previous page for a moment. Fixed: some water drops did not match the color behind them.", "修复：打开 App 或返回桌面时，可能崩溃进入安全模式。雨后水珠里的图标会跟着翻页一起移动，不再先停在上一页。修复：部分雨后水珠的颜色和背景对不上。"),
         ("1.2.2", "Added a Discord link for feedback and suggestions.", "新增 Discord 入口，可以反馈问题和提建议。"),
         ("1.2.1", "Minor adjustments.", "细节调整。"),
         ("1.0.1", "New: the city page has Use My Current Location, so you no longer have to add a city in the Weather app first. It locates you once, only when you tap, saves coordinates rounded to about 1 km, and never runs in the background. Fixed: with no cities added in the Weather app, the city page wrongly said the list had an unknown format.", "新增：选城市页可以直接「用我现在的位置」，不用先去「天气」App 里添加城市。只有点了才定位一次，坐标取整到约一公里后保存，不会在后台定位。修复：「天气」App 里没有添加过城市时，误报「收藏格式认不出来」。"),
