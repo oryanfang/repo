@@ -47,7 +47,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "1.1"
+     "text": "1.1.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -73,6 +73,11 @@
      "class": "DepictionTableButtonView",
      "title": "Report an Issue",
      "action": "https://github.com/oryanfang/xrsh-ios/issues"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Discord",
+     "action": "https://oryanfang.github.io/repo/discord/"
     }
    ]
   },
@@ -120,7 +125,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "1.1"
+     "text": "1.1.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -146,6 +151,11 @@
      "class": "DepictionTableButtonView",
      "title": "反馈问题",
      "action": "https://github.com/oryanfang/xrsh-ios/issues"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Discord",
+     "action": "https://oryanfang.github.io/repo/discord/"
     }
    ]
   },
@@ -153,6 +163,15 @@
    "tabname": "Changelog",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.1.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Added a Discord link for feedback and suggestions.\n\n新增 Discord 入口，可以反馈问题和提建议。"
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "1.1",

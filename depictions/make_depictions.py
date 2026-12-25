@@ -4,6 +4,9 @@
 # 改详情页 / 加更新日志就改这个文件，然后运行：python3 depictions/make_depictions.py
 import json, html, os
 
+# 跳转页在 discord/index.html，换邀请链接只改那里
+DISCORD = "https://oryanfang.github.io/repo/discord/"
+
 BASE = "https://oryanfang.github.io/repo/depictions/"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -41,7 +44,7 @@ PACKAGES = {
 - Card size, corners, spacing, position
 
 Settings live in Settings › xrkit; some options need a respring.""",
-        "rows": [("Version", "0.3.2"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.3.3"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
     },
     "zh": {
@@ -74,10 +77,11 @@ Settings live in Settings › xrkit; some options need a respring.""",
 - 卡片大小、圆角、间距、上下位置
 
 设置在「设置 › xrkit」，部分选项需要注销才生效。""",
-        "rows": [("版本", "0.3.2"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.3.3"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues")],
     },
     "changelog": [
+        ("0.3.3", "Added a Discord link for feedback and suggestions.", "新增 Discord 入口，可以反馈问题和提建议。"),
         ("0.3.2", "- Fixed: the Personal Hotspot control in Control Center lit up but didn't actually turn on the hotspot. It now works like the system's hotspot button and shows the real state\n- Fixed: with Pull Down to Clear on, swiping down from the top-right corner or the Dynamic Island inside an app could close the app. Card gestures now only work while the app switcher is open",
                   "- 修复：控制中心「个人热点」按钮亮了，热点却没有真正打开。现在和系统热点按钮走同一套开关，按钮显示实际状态\n- 修复：开着「下拉清除全部」时，在 App 里从右上角或灵动岛往下滑可能把 App 关掉。现在卡片手势只在多任务界面打开时生效"),
         ("0.3.1", "- Fixed: with Clear Badge on, long-pressing an app that has a badge crashed SpringBoard (could enter Safe Mode)\n- Fixed: Keep Awake in Control Center didn't stop the screen from dimming and auto-locking. It turns off again after a respring",
@@ -139,7 +143,7 @@ Settings live in Settings › xrkit; some options need a respring.""",
 Settings live in Settings › xrhea.
 
 **Known issue:** iPhone 15 Pro / 15 Pro Max sometimes restart with "AOP … low_latency(7) OUTBOX3 not ready". This is an Apple firmware problem that also happens without a jailbreak or tweaks; it is not caused by xrhea. Check About › Restart History; details in the README on GitHub.""",
-        "rows": [("Version", "0.3.4 (pre-release)"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.3.5 (pre-release)"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues"), ("Donate (WeChat)", "/blob/main/docs/wechat-reward.jpg")],
     },
     "zh": {
@@ -183,10 +187,11 @@ Settings live in Settings › xrhea.
 设置在「设置 › xrhea」。
 
 **已知问题：** iPhone 15 Pro / 15 Pro Max 偶尔会因「AOP … low_latency(7) OUTBOX3 not ready」自动重启。这是苹果固件的问题，没越狱、没装插件的手机也会遇到，不是 xrhea 引起的。可以在「关于 › 重启记录」里确认原因，详见 GitHub 上的 README。""",
-        "rows": [("版本", "0.3.4（预览版）"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.3.5（预览版）"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues"), ("赞赏作者（微信）", "/blob/main/docs/wechat-reward.jpg")],
     },
     "changelog": [
+        ("0.3.5 (pre-release)", "- Fixed: with \"Turn On While Charging\" on, Low Power Mode was turned off at 80%. It is now kept on until you unplug; \"Turn Off When Charged\" has no effect while it's on\n- Fixed: Low Power Mode could stay on after unplugging\n- Fixed: pulling down Notification Center could turn on Low Power Mode when \"Turn On When Locked\" was enabled\n- Fixed: Low Power Mode could stay on after a respring or restart\n- Added a Discord link for feedback and suggestions", "- 修复：开着「充电时开启」时，充到 80% 低电量模式会被关掉。现在会保持到拔线；开着它时「充电后关闭」不起作用\n- 修复：拔线后低电量模式有时一直开着\n- 修复：开着「锁屏时开启」时，下拉通知中心可能误开低电量模式\n- 修复：注销或重启后，低电量模式可能一直开着\n- 新增 Discord 入口，可以反馈问题和提建议"),
         ("0.3.4 (pre-release)", "New Charging Self-Test in About that tells you whether the plug-in alert works and why not; plug-in alert steps in the event log and recent records in Copy Debug Info; stuck alerts close after 20 seconds. Fixed Low Power Mode turning off on unlock while charging when both lock and charging rules are on.",
                                 "关于页新增「插电自检」，直接告诉你插电提醒是否正常、没弹的原因；事件日志记下插电提醒的每一步，「复制问题信息」带上最近记录；卡住的提示 20 秒后自动收起。修复同时开着锁屏和充电两条规则时，插着电解锁会关掉低电量模式。"),
         ("0.3.3 (pre-release)", "New Restart History in About: boot times and system crash reasons only, with AOP coprocessor crashes labeled as a known Apple firmware issue. The README now documents the occasional AOP restarts on iPhone 15 Pro.",
@@ -230,7 +235,7 @@ Settings live in Settings › xrhea.
 - Read‑only commands run on their own, changes ask first, destructive commands are blocked
 
 The UI is in English, Chinese, Japanese and Russian.""",
-        "rows": [("Version", "1.1"), ("Supported iOS", "iOS 17 or later"), ("Jailbreak", "roothide (rootless untested)"), ("Author", "xyrith")],
+        "rows": [("Version", "1.1.1"), ("Supported iOS", "iOS 17 or later"), ("Jailbreak", "roothide (rootless untested)"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
     },
     "zh": {
@@ -255,10 +260,11 @@ The UI is in English, Chinese, Japanese and Russian.""",
 - 只读命令自动运行，会改动设备的命令先问你，危险命令直接禁止
 
 界面有中文、英文、日语和俄语。""",
-        "rows": [("版本", "1.1"), ("适用系统", "iOS 17 或更高"), ("越狱环境", "roothide（rootless 未测）"), ("作者", "xyrith")],
+        "rows": [("版本", "1.1.1"), ("适用系统", "iOS 17 或更高"), ("越狱环境", "roothide（rootless 未测）"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues")],
     },
     "changelog": [
+        ("1.1.1", "Added a Discord link for feedback and suggestions.", "新增 Discord 入口，可以反馈问题和提建议。"),
         ("1.1", "- AI assistant (optional, off by default): type `/xr` in a terminal\n- Japanese and Russian\n- Optional extras: tmux after SSH connects, device tools, saved connections\n- Fixes: Chinese input in the real shell, terminal text squeezed into two columns, Local Network prompt language",
                 "- AI 助手（可选，默认关闭）：终端里输入 `/xr` 对话\n- 新增日语和俄语\n- 可选功能：SSH 连上后进入 tmux、设备小工具、常用连接\n- 修复：本机真 shell 中文输入、终端文字被挤成两列、「本地网络」权限提示的语言"),
         ("1.0", "First release.", "第一个版本。"),
@@ -283,7 +289,7 @@ The UI is in English, Chinese, Japanese and Russian.""",
 **Privacy:** nothing is collected or uploaded. The only network request is the About page checking GitHub for a new version.
 
 Settings live in Settings › xrsylph.""",
-        "rows": [("Version", "0.2.0 (pre-release)"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.2.1 (pre-release)"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
     },
     "zh": {
@@ -300,10 +306,11 @@ Settings live in Settings › xrsylph.""",
 **隐私：** 不收集、不上传任何内容。除了关于页到 GitHub 检查新版本，不联网。
 
 设置在「设置 › xrsylph」。""",
-        "rows": [("版本", "0.2.0（预览版）"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.2.1（预览版）"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues")],
     },
     "changelog": [
+        ("0.2.1 (pre-release)", "Added a Discord link for feedback and suggestions.", "新增 Discord 入口，可以反馈问题和提建议。"),
         ("0.2.0 (pre-release)", "First public release, portrait only.", "第一个公开版本，只支持竖屏。"),
     ],
 },
@@ -339,7 +346,7 @@ Settings live in Settings › xrsylph.""",
 **Privacy:** xrlens only notes which app a notification came from, never its content. Nothing leaves the phone except the About page checking GitHub for a new version.
 
 Settings live in Settings › xrlens.""",
-        "rows": [("Version", "0.2.1"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.2.2"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues"), ("Donate (WeChat)", "/blob/main/docs/wechat-reward.jpg")],
     },
     "zh": {
@@ -369,10 +376,11 @@ Settings live in Settings › xrlens.""",
 **隐私：** xrlens 只记录通知来自哪个应用，从不读取通知内容。除了关于页到 GitHub 检查新版本，不联网。
 
 设置在「设置 › xrlens」。""",
-        "rows": [("版本", "0.2.1"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.2.2"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues"), ("赞赏作者（微信）", "/blob/main/docs/wechat-reward.jpg")],
     },
     "changelog": [
+        ("0.2.2", "Added a Discord link for feedback and suggestions.", "新增 Discord 入口，可以反馈问题和提建议。"),
         ("0.2.1", "New screen-off switches, both off by default: Show in Low Power Mode, and Stay On After Breathing (when off, the light turns off and the screen goes fully dark after breathing; turn it on to keep the steady light from 0.1.0). Fixed: breathing stopped after about 8 seconds with 1 Min / 5 Min / Always; no light in Low Power Mode with no explanation; the home bar, and the lock icon and gray outline in the Dynamic Island, still showing while the screen-off light was on.",
                   "熄屏显示新增两个开关，默认都关闭：「低电量模式下也显示」，以及「呼吸结束后常亮」（关闭时呼吸结束后提示灯熄灭、屏幕完全变黑；想保留 0.1.0 的常亮效果请打开）。修复：熄屏呼吸选「1 分」「5 分」「一直」时约 8 秒就停止；低电量模式下不亮也没有说明；熄屏显示时底部白条、灵动岛里的锁图标和灰色描边仍然可见。"),
         ("0.1.0", "First release.", "第一个版本。"),
@@ -405,7 +413,7 @@ Settings live in Settings › xrlens.""",
 **Battery:** moving weather such as rain, snow and fog uses noticeably more power. It only moves while you are looking at the home screen, and pauses in Low Power Mode by default.
 
 **Privacy:** nothing is collected. Weather comes from Apple, which receives the coordinates of the chosen city. Location is used once, only when you tap Use My Current Location; the rounded coordinates are sent to Apple to look up the place name. GitHub is contacted only when you check for updates.""",
-        "rows": [("Version", "1.2.1"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "1.2.2"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues"), ("Donate (WeChat)", "/blob/main/docs/wechat-reward.jpg")],
     },
     "zh": {
@@ -430,10 +438,11 @@ Settings live in Settings › xrlens.""",
 **耗电：** 雨、雪、雾这类会动的天气明显更耗电。只在看着桌面时才动，低电量模式下默认暂停。
 
 **隐私：** 不收集任何信息。天气来自 Apple，请求时会发送所选城市的坐标；只有点「用我现在的位置」才定位一次，查地名时把取整后的坐标发给 Apple；只有检查更新时才访问 GitHub。""",
-        "rows": [("版本", "1.2.1"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "1.2.2"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues"), ("赞赏作者（微信）", "/blob/main/docs/wechat-reward.jpg")],
     },
     "changelog": [
+        ("1.2.2", "Added a Discord link for feedback and suggestions.", "新增 Discord 入口，可以反馈问题和提建议。"),
         ("1.2.1", "Minor adjustments.", "细节调整。"),
         ("1.0.1", "New: the city page has Use My Current Location, so you no longer have to add a city in the Weather app first. It locates you once, only when you tap, saves coordinates rounded to about 1 km, and never runs in the background. Fixed: with no cities added in the Weather app, the city page wrongly said the list had an unknown format.", "新增：选城市页可以直接「用我现在的位置」，不用先去「天气」App 里添加城市。只有点了才定位一次，坐标取整到约一公里后保存，不会在后台定位。修复：「天气」App 里没有添加过城市时，误报「收藏格式认不出来」。"),
         ("1.0", "Winter Solstice. First public release, made on the day of the year with the longest shadows.", "冬至。第一个公开版本，定在一年里影子最长的这一天。"),
@@ -454,6 +463,7 @@ def stack(pkg, lang, shots):
               {"class": "DepictionSeparatorView"}]
     views += [{"class": "DepictionTableTextView", "title": k, "text": v} for k, v in t["rows"]]
     views += [{"class": "DepictionTableButtonView", "title": k, "action": pkg["source"] + suffix} for k, suffix in t["buttons"]]
+    views += [{"class": "DepictionTableButtonView", "title": "Discord", "action": DISCORD}]
     return views
 
 
@@ -489,7 +499,7 @@ for pid, pkg in PACKAGES.items():
 
     shots_html = "".join(f'<img src="{n}.png" alt="{html.escape(a)}">' for n, a in pkg["screenshots"])
     log_html = "".join(f"<h3>{ver}</h3>{md_html(en)}{md_html(zh)}" for ver, en, zh in pkg["changelog"])
-    links = f'<a href="{pkg["source"]}">Source Code · 源代码</a> · <a href="{pkg["source"]}/issues">Report an Issue · 反馈问题</a>'
+    links = f'<a href="{pkg["source"]}">Source Code · 源代码</a> · <a href="{pkg["source"]}/issues">Report an Issue · 反馈问题</a> · <a href="{DISCORD}">Discord</a>'
     page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{pkg["name"]}</title><style>
 body{{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7;color:#111}}

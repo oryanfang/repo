@@ -131,6 +131,25 @@ Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrhea/icon.png
 Name: xrhea
 Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrhea/depiction.json
 
+Package: com.xyrith.xrhea
+Version: 0.3.5
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Installed-Size: 1644
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.xyrith.xrhea_0.3.5_iphoneos-arm64e.deb
+Size: 302690
+MD5sum: 89ee854561eb687406c3a229d1e24cc9
+SHA1: fd9ae174052c297d364c96fdb6dff2ced4b55bbc
+SHA256: 3bc5d5fe4b9011175a08330a36ae3425a8760437bb621c663531a5bcf75b72da
+Section: Tweaks
+Description: Battery and charging tweak for iOS 17: detailed battery info, a charge limit with scheduled full charge, a battery log (charging history, 24-hour level chart, per-app drain, push reconnects, Markdown export), heat protection and bypass charging, Low Power Mode automation with 120 Hz kept, and Dynamic Island alerts. Only tested on iOS 17.3.1; requires a roothide jailbreak.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrhea/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrhea/icon.png
+Name: xrhea
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrhea/depiction.json
+
 Package: com.xyrith.xrkit
 Version: 0.2.0
 Architecture: iphoneos-arm64e
@@ -264,6 +283,25 @@ Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/icon.png
 Name: xrkit
 Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/depiction.json
 
+Package: com.xyrith.xrkit
+Version: 0.3.3
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Installed-Size: 3528
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.xyrith.xrkit_0.3.3_iphoneos-arm64e.deb
+Size: 275524
+MD5sum: 27e4d2a6efba8874bbe2846d6cf3f21d
+SHA1: 2d8813517fdafaa03d56b4cea7f0e82604936a8d
+SHA256: d3ad812d83fd84ab1d5be3b62facb7221d9f08fbe232a56f8d1e86e7625ae1b3
+Section: Tweaks
+Description: All-in-one tweak for iOS 17: Home Screen, Lock Screen, Control Center and App Switcher. Only tested on iOS 17.3.1; requires a roothide jailbreak.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/icon.png
+Name: xrkit
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/depiction.json
+
 Package: com.xyrith.xrlens
 Version: 0.1.0
 Architecture: iphoneos-arm64e
@@ -294,6 +332,25 @@ Size: 129028
 MD5sum: fdf02711e9fbdbcc94a0cd3400c88318
 SHA1: d46ff5397e8f75c74620fd4d28a73d022a406600
 SHA256: 5e5f3a1f6b7ee6df7235b28111a337993016802855905e3da725ce9b03363569
+Section: Tweaks
+Description: A notification light inside the Dynamic Island. Only tested on iOS 17.3.1; requires a roothide jailbreak.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrlens/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrlens/icon.png
+Name: xrlens
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrlens/depiction.json
+
+Package: com.xyrith.xrlens
+Version: 0.2.2
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Installed-Size: 796
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.xyrith.xrlens_0.2.2_iphoneos-arm64e.deb
+Size: 128352
+MD5sum: 355dd8b3a51827d1cd6adffaf3741809
+SHA1: b9c269a6e03b41832a0e82da118f576f8d905808
+SHA256: 75edf6908157fb57254c710c4cee566f5053a696952c9258223fdb786e317704
 Section: Tweaks
 Description: A notification light inside the Dynamic Island. Only tested on iOS 17.3.1; requires a roothide jailbreak.
 Author: xyrith
@@ -338,6 +395,42 @@ Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/icon.png
 Name: xrsh
 Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/depiction.json
 
+Package: com.xyrith.xrsh
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: xyrith
+Depends: firmware (>= 17.0)
+Filename: debs/com.xyrith.xrsh_1.1.1_iphoneos-arm64.deb
+Size: 3856940
+MD5sum: 43e74fb189651cd11445f0d3edc6f1ec
+SHA1: 3a17e6ef2fda39f3d5d0fc23194b9e7f2960a50d
+SHA256: b34d0fbd2375438cd80375fd53ce074a51ba6d3f6b50194b600d6f036d09d372
+Section: Networking
+Description: Lightweight SSH client and LAN scanner for iOS, with a real shell on jailbroken devices. Requires iOS 17 or later.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/icon.png
+Name: xrsh
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/depiction.json
+
+Package: com.xyrith.xrsh
+Version: 1.1.1
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Depends: firmware (>= 17.0)
+Filename: debs/com.xyrith.xrsh_1.1.1_iphoneos-arm64e.deb
+Size: 3857548
+MD5sum: fa2a1355fb673f874f6a3e8538bc25b4
+SHA1: 3c79a7841438f8ce65769bf2d8955075b25dfb10
+SHA256: d82ae4b9e80d004c88f6aa093732c36beb7c950fa9c7e1cdf89edb41d7f4cbd0
+Section: Networking
+Description: Lightweight SSH client and LAN scanner for iOS, with a real shell on jailbroken devices. Requires iOS 17 or later.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/icon.png
+Name: xrsh
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/depiction.json
+
 Package: com.xyrith.xrsylph
 Version: 0.2.0
 Architecture: iphoneos-arm64e
@@ -349,6 +442,25 @@ Size: 117118
 MD5sum: e10b6bc274f0e46f917909292ab6c403
 SHA1: 3756b9a31fa2636bfdb5e38e5a6b49bc909e172e
 SHA256: 36dc6968d8b2752e9acec68247646c7380ac917dcdcb153a709c0b86877d33eb
+Section: Tweaks
+Description: Preview release. Reply to messages in a floating window without leaving the current app. Portrait only for now. Only tested on iOS 17.3.1; requires a roothide jailbreak.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsylph/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsylph/icon.png
+Name: xrsylph
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsylph/depiction.json
+
+Package: com.xyrith.xrsylph
+Version: 0.2.1
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Installed-Size: 712
+Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
+Filename: debs/com.xyrith.xrsylph_0.2.1_iphoneos-arm64e.deb
+Size: 117096
+MD5sum: 6623c8993d1f150990d69013902393e4
+SHA1: 42761de8c7915615ec7f531d32592e03928ad9f0
+SHA256: 98c900ea70654bfb89cbfa451c8bb4d6c3a09748e04f86cee7607d3d086a5c99
 Section: Tweaks
 Description: Preview release. Reply to messages in a floating window without leaving the current app. Portrait only for now. Only tested on iOS 17.3.1; requires a roothide jailbreak.
 Author: xyrith
@@ -406,6 +518,25 @@ Size: 1843544
 MD5sum: 0fa856daa4b2cfde16d1acc7ad6fb1b4
 SHA1: 005c8dbefba3f29c5a67734578e4902bbc58ebd4
 SHA256: 8f846dce3800983b6effb9230a35208a666fb0e7e39be4aa791a7d2e877e8ff4
+Section: Tweaks
+Description: Weather, sunlight and moonlight on your home screen. Only tested on iOS 17.3.1; requires a roothide jailbreak.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrxichuang/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrxichuang/icon.png
+Name: 西窗
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrxichuang/depiction.json
+
+Package: com.xyrith.xrxichuang
+Version: 1.2.2
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Installed-Size: 3484
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: debs/com.xyrith.xrxichuang_1.2.2_iphoneos-arm64e.deb
+Size: 1844156
+MD5sum: be40f5eb3189486140e271ed20d6d31f
+SHA1: fd10d85ad54f524362cd03752ca45cf986b37b5e
+SHA256: 3cbd784ad7183e12ee7adefb09755562e8456fde80e7315ae29181aa1f5d826e
 Section: Tweaks
 Description: Weather, sunlight and moonlight on your home screen. Only tested on iOS 17.3.1; requires a roothide jailbreak.
 Author: xyrith

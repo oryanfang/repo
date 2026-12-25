@@ -43,7 +43,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "1.2.1"
+     "text": "1.2.2"
     },
     {
      "class": "DepictionTableTextView",
@@ -74,6 +74,11 @@
      "class": "DepictionTableButtonView",
      "title": "Donate (WeChat)",
      "action": "https://github.com/oryanfang/xrxichuang/blob/main/docs/wechat-reward.jpg"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Discord",
+     "action": "https://oryanfang.github.io/repo/discord/"
     }
    ]
   },
@@ -117,7 +122,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "1.2.1"
+     "text": "1.2.2"
     },
     {
      "class": "DepictionTableTextView",
@@ -148,6 +153,11 @@
      "class": "DepictionTableButtonView",
      "title": "赞赏作者（微信）",
      "action": "https://github.com/oryanfang/xrxichuang/blob/main/docs/wechat-reward.jpg"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Discord",
+     "action": "https://oryanfang.github.io/repo/discord/"
     }
    ]
   },
@@ -155,6 +165,15 @@
    "tabname": "Changelog",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.2.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Added a Discord link for feedback and suggestions.\n\n新增 Discord 入口，可以反馈问题和提建议。"
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "1.2.1",

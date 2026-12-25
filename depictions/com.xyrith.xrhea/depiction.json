@@ -47,7 +47,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "0.3.4 (pre-release)"
+     "text": "0.3.5 (pre-release)"
     },
     {
      "class": "DepictionTableTextView",
@@ -78,6 +78,11 @@
      "class": "DepictionTableButtonView",
      "title": "Donate (WeChat)",
      "action": "https://github.com/oryanfang/xrhea/blob/main/docs/wechat-reward.jpg"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Discord",
+     "action": "https://oryanfang.github.io/repo/discord/"
     }
    ]
   },
@@ -125,7 +130,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "0.3.4（预览版）"
+     "text": "0.3.5（预览版）"
     },
     {
      "class": "DepictionTableTextView",
@@ -156,6 +161,11 @@
      "class": "DepictionTableButtonView",
      "title": "赞赏作者（微信）",
      "action": "https://github.com/oryanfang/xrhea/blob/main/docs/wechat-reward.jpg"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Discord",
+     "action": "https://oryanfang.github.io/repo/discord/"
     }
    ]
   },
@@ -163,6 +173,15 @@
    "tabname": "Changelog",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.3.5 (pre-release)",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Fixed: with \"Turn On While Charging\" on, Low Power Mode was turned off at 80%. It is now kept on until you unplug; \"Turn Off When Charged\" has no effect while it's on\n- Fixed: Low Power Mode could stay on after unplugging\n- Fixed: pulling down Notification Center could turn on Low Power Mode when \"Turn On When Locked\" was enabled\n- Fixed: Low Power Mode could stay on after a respring or restart\n- Added a Discord link for feedback and suggestions\n\n- 修复：开着「充电时开启」时，充到 80% 低电量模式会被关掉。现在会保持到拔线；开着它时「充电后关闭」不起作用\n- 修复：拔线后低电量模式有时一直开着\n- 修复：开着「锁屏时开启」时，下拉通知中心可能误开低电量模式\n- 修复：注销或重启后，低电量模式可能一直开着\n- 新增 Discord 入口，可以反馈问题和提建议"
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "0.3.4 (pre-release)",
