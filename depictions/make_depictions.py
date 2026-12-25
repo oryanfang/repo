@@ -264,6 +264,49 @@ The UI is in English, Chinese, Japanese and Russian.""",
         ("1.0", "First release.", "第一个版本。"),
     ],
 },
+"com.xyrith.xrsylph": {
+    "name": "xrsylph", "tint": "#0EA5B7", "icon": True,
+    "screenshots": [("en-drag", "Drag a Banner"), ("en-window", "Floating Window"), ("en-home", "Settings")],
+    "screenshots_zh": [("zh-drag", "拖动横幅"), ("zh-window", "小窗"), ("zh-home", "设置首页")],
+    "source": "https://github.com/oryanfang/xrsylph",
+    "en": {
+        "intro": "Reply in a floating window without leaving the app you're in: hold a notification banner, drag it to the side of the screen, and the app opens in a small window.",
+        "note": "> **Preview release, portrait only for now.** Only tested on iOS 17.3.1 (iPhone 15 Pro Max); other versions and models may not work. Requires a **roothide** jailbreak. The settings are in English and Chinese (About › Language).",
+        "features": """- Hold a notification banner from an allowed app, drag it to either side of the screen, and the app opens in a floating window
+- Drag the window to move it; push it off the side to close; drag its side or bottom edge outward to go full screen
+- Three keyboard styles, four window sizes
+- Launch Apps Early starts the app when a message arrives so the window opens faster (uses more battery, can be turned off)
+- Turns itself off if SpringBoard quits unexpectedly three times in a row
+
+**Known limits:** the window only opens from a notification banner; system keyboard only; whether it lands in the conversation is up to the app.
+
+**Privacy:** nothing is collected or uploaded. The only network request is the About page checking GitHub for a new version.
+
+Settings live in Settings › xrsylph.""",
+        "rows": [("Version", "0.2.0 (pre-release)"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
+    },
+    "zh": {
+        "intro": "不离开当前应用，在悬浮窗里回消息：按住通知横幅，拖到屏幕侧边松手，那个应用就在小窗里打开。",
+        "note": "> **预览版，目前只支持竖屏。** 只在 iOS 17.3.1（iPhone 15 Pro Max）上测试过，其他版本和机型可能不可用。需要 **roothide** 越狱环境。设置页有中文和英文（关于 › 语言）。",
+        "features": """- 按住所选应用的通知横幅，拖到屏幕两侧松手，在小窗中打开这个应用
+- 拖动小窗可以移动，推出侧边关闭，往外拖侧边或底边进入全屏
+- 三种键盘样式，四档小窗大小
+- 提前启动应用：来消息时先在后台启动，小窗打开更快（耗电量会增加，可以关闭）
+- SpringBoard 连续三次异常退出时，插件自动停用
+
+**已知限制：** 小窗只能从通知横幅打开；只支持系统键盘；打开后停在聊天里还是首页，取决于应用自己。
+
+**隐私：** 不收集、不上传任何内容。除了关于页到 GitHub 检查新版本，不联网。
+
+设置在「设置 › xrsylph」。""",
+        "rows": [("版本", "0.2.0（预览版）"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "buttons": [("源代码", ""), ("反馈问题", "/issues")],
+    },
+    "changelog": [
+        ("0.2.0 (pre-release)", "First public release, portrait only.", "第一个公开版本，只支持竖屏。"),
+    ],
+},
 "com.xyrith.xrlens": {
     "name": "xrlens", "tint": "#0EA5B7", "icon": True,
     "screenshots": [("en-home", "Home"), ("en-colors", "Colors"), ("en-night", "Night and Screen Off")],

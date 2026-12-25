@@ -338,6 +338,25 @@ Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/icon.png
 Name: xrsh
 Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsh/depiction.json
 
+Package: com.xyrith.xrsylph
+Version: 0.2.0
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Installed-Size: 712
+Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
+Filename: debs/com.xyrith.xrsylph_0.2.0_iphoneos-arm64e.deb
+Size: 117118
+MD5sum: e10b6bc274f0e46f917909292ab6c403
+SHA1: 3756b9a31fa2636bfdb5e38e5a6b49bc909e172e
+SHA256: 36dc6968d8b2752e9acec68247646c7380ac917dcdcb153a709c0b86877d33eb
+Section: Tweaks
+Description: Preview release. Reply to messages in a floating window without leaving the current app. Portrait only for now. Only tested on iOS 17.3.1; requires a roothide jailbreak.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsylph/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsylph/icon.png
+Name: xrsylph
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrsylph/depiction.json
+
 Package: com.xyrith.xrxichuang
 Version: 1.0
 Architecture: iphoneos-arm64e
