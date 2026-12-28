@@ -276,40 +276,48 @@ The UI is in English, Chinese, Japanese and Russian.""",
     "screenshots_zh": [("zh-drag", "拖动横幅"), ("zh-window", "小窗"), ("zh-home", "设置首页")],
     "source": "https://github.com/oryanfang/xrsylph",
     "en": {
-        "intro": "Reply in a floating window without leaving the app you're in: hold a notification banner, drag it to the side of the screen, and the app opens in a small window.",
+        "intro": "Reply in a floating window without leaving the app you're in: hold a notification banner, drag it to the side of the screen, and the app opens in a small window. Or hold the bottom of the screen to open one any time.",
         "note": "> **Preview release, portrait only for now.** Only tested on iOS 17.3.1 (iPhone 15 Pro Max); other versions and models may not work. Requires a **roothide** jailbreak. The settings are in English and Chinese (About › Language).",
         "features": """- Hold a notification banner from an allowed app, drag it to either side of the screen, and the app opens in a floating window
+- Hold the bottom of the screen (or the clock) to open a window any time: release for the last app you used, slide to pick another
+- Open in Window in the Home Screen icon menu, for every app
 - Drag the window to move it; push it off the side to close; drag its side or bottom edge outward to go full screen
-- Three keyboard styles, four window sizes
+- Three keyboard styles, four window sizes; keep a fixed scale, or show more as the window gets bigger
+- Quits the app about 10 seconds after you close the window, unless it has a card in the app switcher, is on a call or playing media
 - Launch Apps Early starts the app when a message arrives so the window opens faster (uses more battery, can be turned off)
 - Turns itself off if SpringBoard quits unexpectedly three times in a row
 
-**Known limits:** the window only opens from a notification banner; system keyboard only; whether it lands in the conversation is up to the app.
+**Known limits:** portrait only; system keyboard only; with Fits Size, some apps may not lay out correctly; whether it lands in the conversation is up to the app.
 
 **Privacy:** nothing is collected or uploaded. The only network request is the About page checking GitHub for a new version.
 
 Settings live in Settings › xrsylph.""",
-        "rows": [("Version", "0.2.1 (pre-release)"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.3.2 (pre-release)"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
     },
     "zh": {
-        "intro": "不离开当前应用，在悬浮窗里回消息：按住通知横幅，拖到屏幕侧边松手，那个应用就在小窗里打开。",
+        "intro": "不离开当前应用，在悬浮窗里回消息：按住通知横幅，拖到屏幕侧边松手，那个应用就在小窗里打开。没有新消息时，按住屏幕底部也能打开。",
         "note": "> **预览版，目前只支持竖屏。** 只在 iOS 17.3.1（iPhone 15 Pro Max）上测试过，其他版本和机型可能不可用。需要 **roothide** 越狱环境。设置页有中文和英文（关于 › 语言）。",
         "features": """- 按住所选应用的通知横幅，拖到屏幕两侧松手，在小窗中打开这个应用
+- 按住屏幕底部（或时间）随时打开小窗：松手打开上次用过的，滑动换一个
+- 长按桌面图标，菜单里有「小窗打开」，所有应用可用
 - 拖动小窗可以移动，推出侧边关闭，往外拖侧边或底边进入全屏
-- 三种键盘样式，四档小窗大小
+- 三种键盘样式，四档小窗大小；可以固定比例，也可以让小窗越大显示的内容越多
+- 关闭小窗约 10 秒后自动结束应用；多任务里有卡片、正在通话或播放时不结束
 - 提前启动应用：来消息时先在后台启动，小窗打开更快（耗电量会增加，可以关闭）
 - SpringBoard 连续三次异常退出时，插件自动停用
 
-**已知限制：** 小窗只能从通知横幅打开；只支持系统键盘；打开后停在聊天里还是首页，取决于应用自己。
+**已知限制：** 只支持竖屏；只支持系统键盘；选「随大小变化」时个别应用排版可能不正常；打开后停在聊天里还是首页，取决于应用自己。
 
 **隐私：** 不收集、不上传任何内容。除了关于页到 GitHub 检查新版本，不联网。
 
 设置在「设置 › xrsylph」。""",
-        "rows": [("版本", "0.2.1（预览版）"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.3.2（预览版）"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues")],
     },
     "changelog": [
+        ("0.3.2 (pre-release)", '- Open a window any time, without waiting for a notification: hold the bottom of the screen until the app icons appear, then release to open the last app you used. Slide to pick another, or move away to cancel. You can switch to holding the clock at the top left under Gestures\n- Touch and hold a Home Screen icon and choose Open in Window. Works with every app\n- New Content option: Fixed Scale (the default) shrinks the full-screen app as a whole; Fits Size shows more as the window gets bigger\n- About 10 seconds after you push the window away or double-tap to close it, the app is quit. Apps with a card in the app switcher, on a call or playing media are left alone\n- The window now shows the whole app by default instead of cutting off the bottom, so it is taller than before\n- Going full screen from the window is smoother, with no pause or jump when you let go\n- Reorganized the Gestures page\n- Fixed: the latest messages could be hidden while typing\n- Fixed: taps near the bottom of the window could hit the keyboard instead\n- Fixed: with Launch Apps Early on, an app you had already opened could be closed by the tweak',
+                                '- 不用等通知，随时打开小窗：按住屏幕底部，出现应用图标后松手，打开上次用过的；滑动换一个，移开取消。也可以在「手势」里改成按住左上角的时间\n- 长按桌面图标，菜单里多了「小窗打开」，所有应用都能用\n- 「显示内容」选项：「固定比例」（默认）把全屏的画面整个缩小；「随大小变化」是小窗越大，显示的内容越多\n- 推走或双击关闭小窗，约 10 秒后自动结束这个应用。多任务里有它的卡片，或正在通话、播放时，不会结束\n- 小窗默认显示应用的完整画面，不再裁掉底部，所以比之前高\n- 从小窗拉成全屏更连贯，松手后画面不再停顿或跳动\n- 重新整理了「手势」设置页\n- 修复：打字时，最新消息可能被挡住\n- 修复：点小窗底部时，可能误触到键盘\n- 修复：开着「提前启动应用」时，已经打开用过的应用可能被插件结束'),
         ("0.2.1 (pre-release)", "Added a Discord link for feedback and suggestions.", "新增 Discord 入口，可以反馈问题和提建议。"),
         ("0.2.0 (pre-release)", "First public release, portrait only.", "第一个公开版本，只支持竖屏。"),
     ],

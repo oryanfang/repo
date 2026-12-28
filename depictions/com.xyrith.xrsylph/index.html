@@ -5,29 +5,57 @@ body{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7
 .card{background:#fff;border-radius:12px;padding:12px 16px;margin-bottom:12px}h3{margin:12px 0 4px}ul{padding-left:20px;margin:4px 0}
 .head{display:flex;align-items:center;gap:12px}.head img{width:60px;height:60px;border-radius:13px}a{color:#0EA5B7}
 .shots{display:flex;gap:8px;overflow-x:auto}.shots img{width:30%;min-width:120px;border-radius:10px}</style></head><body>
-<div class="card head"><img src="icon.png" alt=""><div><b>xrsylph</b> 0.2.1 (pre-release)<br><small>Reply in a floating window without leaving the app you&#x27;re in</small></div></div>
+<div class="card head"><img src="icon.png" alt=""><div><b>xrsylph</b> 0.3.2 (pre-release)<br><small>Reply in a floating window without leaving the app you&#x27;re in</small></div></div>
 <div class="card shots"><img src="en-drag.png" alt="Drag a Banner"><img src="en-window.png" alt="Floating Window"><img src="en-home.png" alt="Settings"></div>
-<div class="card"><p>Reply in a floating window without leaving the app you&#x27;re in: hold a notification banner, drag it to the side of the screen, and the app opens in a small window.</p><ul>
+<div class="card"><p>Reply in a floating window without leaving the app you&#x27;re in: hold a notification banner, drag it to the side of the screen, and the app opens in a small window. Or hold the bottom of the screen to open one any time.</p><ul>
 <li>Hold a notification banner from an allowed app, drag it to either side of the screen, and the app opens in a floating window</li>
+<li>Hold the bottom of the screen (or the clock) to open a window any time: release for the last app you used, slide to pick another</li>
+<li>Open in Window in the Home Screen icon menu, for every app</li>
 <li>Drag the window to move it; push it off the side to close; drag its side or bottom edge outward to go full screen</li>
-<li>Three keyboard styles, four window sizes</li>
+<li>Three keyboard styles, four window sizes; keep a fixed scale, or show more as the window gets bigger</li>
+<li>Quits the app about 10 seconds after you close the window, unless it has a card in the app switcher, is on a call or playing media</li>
 <li>Launch Apps Early starts the app when a message arrives so the window opens faster (uses more battery, can be turned off)</li>
 <li>Turns itself off if SpringBoard quits unexpectedly three times in a row</li>
 </ul>
-<p><b>Known limits:</b> the window only opens from a notification banner; system keyboard only; whether it lands in the conversation is up to the app.</p>
+<p><b>Known limits:</b> portrait only; system keyboard only; with Fits Size, some apps may not lay out correctly; whether it lands in the conversation is up to the app.</p>
 <p><b>Privacy:</b> nothing is collected or uploaded. The only network request is the About page checking GitHub for a new version.</p>
 <p>Settings live in Settings › xrsylph.</p></div>
 <div class="card"><p><b>Preview release, portrait only for now.</b> Only tested on iOS 17.3.1 (iPhone 15 Pro Max); other versions and models may not work. Requires a <b>roothide</b> jailbreak. The settings are in English and Chinese (About › Language).</p></div>
-<div class="card"><h3>中文</h3><p>不离开当前应用，在悬浮窗里回消息：按住通知横幅，拖到屏幕侧边松手，那个应用就在小窗里打开。</p><ul>
+<div class="card"><h3>中文</h3><p>不离开当前应用，在悬浮窗里回消息：按住通知横幅，拖到屏幕侧边松手，那个应用就在小窗里打开。没有新消息时，按住屏幕底部也能打开。</p><ul>
 <li>按住所选应用的通知横幅，拖到屏幕两侧松手，在小窗中打开这个应用</li>
+<li>按住屏幕底部（或时间）随时打开小窗：松手打开上次用过的，滑动换一个</li>
+<li>长按桌面图标，菜单里有「小窗打开」，所有应用可用</li>
 <li>拖动小窗可以移动，推出侧边关闭，往外拖侧边或底边进入全屏</li>
-<li>三种键盘样式，四档小窗大小</li>
+<li>三种键盘样式，四档小窗大小；可以固定比例，也可以让小窗越大显示的内容越多</li>
+<li>关闭小窗约 10 秒后自动结束应用；多任务里有卡片、正在通话或播放时不结束</li>
 <li>提前启动应用：来消息时先在后台启动，小窗打开更快（耗电量会增加，可以关闭）</li>
 <li>SpringBoard 连续三次异常退出时，插件自动停用</li>
 </ul>
-<p><b>已知限制：</b> 小窗只能从通知横幅打开；只支持系统键盘；打开后停在聊天里还是首页，取决于应用自己。</p>
+<p><b>已知限制：</b> 只支持竖屏；只支持系统键盘；选「随大小变化」时个别应用排版可能不正常；打开后停在聊天里还是首页，取决于应用自己。</p>
 <p><b>隐私：</b> 不收集、不上传任何内容。除了关于页到 GitHub 检查新版本，不联网。</p>
 <p>设置在「设置 › xrsylph」。</p><p><b>预览版，目前只支持竖屏。</b> 只在 iOS 17.3.1（iPhone 15 Pro Max）上测试过，其他版本和机型可能不可用。需要 <b>roothide</b> 越狱环境。设置页有中文和英文（关于 › 语言）。</p></div>
-<div class="card"><h3>Changelog · 更新日志</h3><h3>0.2.1 (pre-release)</h3><p>Added a Discord link for feedback and suggestions.</p><p>新增 Discord 入口，可以反馈问题和提建议。</p><h3>0.2.0 (pre-release)</h3><p>First public release, portrait only.</p><p>第一个公开版本，只支持竖屏。</p></div>
+<div class="card"><h3>Changelog · 更新日志</h3><h3>0.3.2 (pre-release)</h3><ul>
+<li>Open a window any time, without waiting for a notification: hold the bottom of the screen until the app icons appear, then release to open the last app you used. Slide to pick another, or move away to cancel. You can switch to holding the clock at the top left under Gestures</li>
+<li>Touch and hold a Home Screen icon and choose Open in Window. Works with every app</li>
+<li>New Content option: Fixed Scale (the default) shrinks the full-screen app as a whole; Fits Size shows more as the window gets bigger</li>
+<li>About 10 seconds after you push the window away or double-tap to close it, the app is quit. Apps with a card in the app switcher, on a call or playing media are left alone</li>
+<li>The window now shows the whole app by default instead of cutting off the bottom, so it is taller than before</li>
+<li>Going full screen from the window is smoother, with no pause or jump when you let go</li>
+<li>Reorganized the Gestures page</li>
+<li>Fixed: the latest messages could be hidden while typing</li>
+<li>Fixed: taps near the bottom of the window could hit the keyboard instead</li>
+<li>Fixed: with Launch Apps Early on, an app you had already opened could be closed by the tweak</li>
+</ul><ul>
+<li>不用等通知，随时打开小窗：按住屏幕底部，出现应用图标后松手，打开上次用过的；滑动换一个，移开取消。也可以在「手势」里改成按住左上角的时间</li>
+<li>长按桌面图标，菜单里多了「小窗打开」，所有应用都能用</li>
+<li>「显示内容」选项：「固定比例」（默认）把全屏的画面整个缩小；「随大小变化」是小窗越大，显示的内容越多</li>
+<li>推走或双击关闭小窗，约 10 秒后自动结束这个应用。多任务里有它的卡片，或正在通话、播放时，不会结束</li>
+<li>小窗默认显示应用的完整画面，不再裁掉底部，所以比之前高</li>
+<li>从小窗拉成全屏更连贯，松手后画面不再停顿或跳动</li>
+<li>重新整理了「手势」设置页</li>
+<li>修复：打字时，最新消息可能被挡住</li>
+<li>修复：点小窗底部时，可能误触到键盘</li>
+<li>修复：开着「提前启动应用」时，已经打开用过的应用可能被插件结束</li>
+</ul><h3>0.2.1 (pre-release)</h3><p>Added a Discord link for feedback and suggestions.</p><p>新增 Discord 入口，可以反馈问题和提建议。</p><h3>0.2.0 (pre-release)</h3><p>First public release, portrait only.</p><p>第一个公开版本，只支持竖屏。</p></div>
 <div class="card"><a href="https://github.com/oryanfang/xrsylph">Source Code · 源代码</a> · <a href="https://github.com/oryanfang/xrsylph/issues">Report an Issue · 反馈问题</a> · <a href="https://oryanfang.github.io/repo/discord/">Discord</a></div>
 </body></html>
