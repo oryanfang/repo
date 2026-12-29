@@ -32,7 +32,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- Hold a notification banner from an allowed app, drag it to either side of the screen, and the app opens in a floating window\n- Hold the bottom of the screen (or the clock) to open a window any time: release for the last app you used, slide to pick another\n- Open in Window in the Home Screen icon menu, for every app\n- Drag the window to move it; push it off the side to close; drag its side or bottom edge outward to go full screen\n- Three keyboard styles, four window sizes; keep a fixed scale, or show more as the window gets bigger\n- Quits the app about 10 seconds after you close the window, unless it has a card in the app switcher, is on a call or playing media\n- Launch Apps Early starts the app when a message arrives so the window opens faster (uses more battery, can be turned off)\n- Turns itself off if SpringBoard quits unexpectedly three times in a row\n\n**Known limits:** portrait only; system keyboard only; with Fits Size, some apps may not lay out correctly; whether it lands in the conversation is up to the app.\n\n**Privacy:** nothing is collected or uploaded. The only network request is the About page checking GitHub for a new version.\n\nSettings live in Settings › xrsylph."
+     "markdown": "- Hold a notification banner from an allowed app, drag it to either side of the screen, and the app opens in a floating window\n- Hold the bottom of the screen (or the clock) to open a window any time: release for the last app you used, slide to pick another\n- Open in Window in the Home Screen icon menu, for every app\n- Drag the window to move it; push it off the side to close; drag its side or bottom edge outward to go full screen\n- Three keyboard styles, four window sizes; keep a fixed scale, or show more as the window gets bigger\n- Quits the app about 10 seconds after you close the window, unless you open it again, or it is on a call, playing media or in Picture in Picture\n- Launch Apps Early starts the app when a message arrives so the window opens faster (uses more battery, can be turned off)\n- Turns itself off if SpringBoard quits unexpectedly three times in a row\n\n**Known limits:** portrait only; system keyboard only; with Fits Size, some apps may not lay out correctly; whether it lands in the conversation is up to the app.\n\n**Privacy:** nothing is collected or uploaded. The only network request is the About page checking GitHub for a new version. Issue reports are shown in full first and are never sent automatically.\n\nSettings live in Settings › xrsylph."
     },
     {
      "class": "DepictionSeparatorView"
@@ -47,7 +47,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "0.3.2 (pre-release)"
+     "text": "0.3.3 (pre-release)"
     },
     {
      "class": "DepictionTableTextView",
@@ -110,7 +110,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 按住所选应用的通知横幅，拖到屏幕两侧松手，在小窗中打开这个应用\n- 按住屏幕底部（或时间）随时打开小窗：松手打开上次用过的，滑动换一个\n- 长按桌面图标，菜单里有「小窗打开」，所有应用可用\n- 拖动小窗可以移动，推出侧边关闭，往外拖侧边或底边进入全屏\n- 三种键盘样式，四档小窗大小；可以固定比例，也可以让小窗越大显示的内容越多\n- 关闭小窗约 10 秒后自动结束应用；多任务里有卡片、正在通话或播放时不结束\n- 提前启动应用：来消息时先在后台启动，小窗打开更快（耗电量会增加，可以关闭）\n- SpringBoard 连续三次异常退出时，插件自动停用\n\n**已知限制：** 只支持竖屏；只支持系统键盘；选「随大小变化」时个别应用排版可能不正常；打开后停在聊天里还是首页，取决于应用自己。\n\n**隐私：** 不收集、不上传任何内容。除了关于页到 GitHub 检查新版本，不联网。\n\n设置在「设置 › xrsylph」。"
+     "markdown": "- 按住所选应用的通知横幅，拖到屏幕两侧松手，在小窗中打开这个应用\n- 按住屏幕底部（或时间）随时打开小窗：松手打开上次用过的，滑动换一个\n- 长按桌面图标，菜单里有「小窗打开」，所有应用可用\n- 拖动小窗可以移动，推出侧边关闭，往外拖侧边或底边进入全屏\n- 三种键盘样式，四档小窗大小；可以固定比例，也可以让小窗越大显示的内容越多\n- 关闭小窗约 10 秒后自动结束应用；又打开了，或正在通话、播放、使用画中画时不结束\n- 提前启动应用：来消息时先在后台启动，小窗打开更快（耗电量会增加，可以关闭）\n- SpringBoard 连续三次异常退出时，插件自动停用\n\n**已知限制：** 只支持竖屏；只支持系统键盘；选「随大小变化」时个别应用排版可能不正常；打开后停在聊天里还是首页，取决于应用自己。\n\n**隐私：** 不收集、不上传任何内容。除了关于页到 GitHub 检查新版本，不联网。反馈报告会先完整显示，不会自动发送。\n\n设置在「设置 › xrsylph」。"
     },
     {
      "class": "DepictionSeparatorView"
@@ -125,7 +125,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "0.3.2（预览版）"
+     "text": "0.3.3（预览版）"
     },
     {
      "class": "DepictionTableTextView",
@@ -163,6 +163,15 @@
    "tabname": "Changelog",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.3.3 (pre-release)",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Report an Issue now puts together a report you can save as an image and send to the developer, with no GitHub account needed. You see the full text first, and nothing is sent automatically\n- An app is now quit whenever you do not open it again within 10 seconds of closing its window, even if it has a card in the app switcher. Apps on a call, playing media or in Picture in Picture are left alone\n- Fixed: in some apps, typing could push the content out of view\n- Fixed: an app using Picture in Picture could be quit after you closed its window\n\n- 「反馈问题」会整理一份报告，可以存成图片直接发给作者，不需要 GitHub。内容会先完整显示，不会自动发送\n- 关闭小窗后，10 秒内没有再打开就结束应用，不再看多任务里有没有它的卡片。正在通话、播放或使用画中画时不会结束\n- 修复：在部分应用里打字时，内容会被顶出画面\n- 修复：使用画中画时，关闭小窗后应用可能被结束"
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "0.3.2 (pre-release)",

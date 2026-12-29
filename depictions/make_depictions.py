@@ -283,16 +283,16 @@ The UI is in English, Chinese, Japanese and Russian.""",
 - Open in Window in the Home Screen icon menu, for every app
 - Drag the window to move it; push it off the side to close; drag its side or bottom edge outward to go full screen
 - Three keyboard styles, four window sizes; keep a fixed scale, or show more as the window gets bigger
-- Quits the app about 10 seconds after you close the window, unless it has a card in the app switcher, is on a call or playing media
+- Quits the app about 10 seconds after you close the window, unless you open it again, or it is on a call, playing media or in Picture in Picture
 - Launch Apps Early starts the app when a message arrives so the window opens faster (uses more battery, can be turned off)
 - Turns itself off if SpringBoard quits unexpectedly three times in a row
 
 **Known limits:** portrait only; system keyboard only; with Fits Size, some apps may not lay out correctly; whether it lands in the conversation is up to the app.
 
-**Privacy:** nothing is collected or uploaded. The only network request is the About page checking GitHub for a new version.
+**Privacy:** nothing is collected or uploaded. The only network request is the About page checking GitHub for a new version. Issue reports are shown in full first and are never sent automatically.
 
 Settings live in Settings › xrsylph.""",
-        "rows": [("Version", "0.3.2 (pre-release)"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.3.3 (pre-release)"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
     },
     "zh": {
@@ -303,19 +303,21 @@ Settings live in Settings › xrsylph.""",
 - 长按桌面图标，菜单里有「小窗打开」，所有应用可用
 - 拖动小窗可以移动，推出侧边关闭，往外拖侧边或底边进入全屏
 - 三种键盘样式，四档小窗大小；可以固定比例，也可以让小窗越大显示的内容越多
-- 关闭小窗约 10 秒后自动结束应用；多任务里有卡片、正在通话或播放时不结束
+- 关闭小窗约 10 秒后自动结束应用；又打开了，或正在通话、播放、使用画中画时不结束
 - 提前启动应用：来消息时先在后台启动，小窗打开更快（耗电量会增加，可以关闭）
 - SpringBoard 连续三次异常退出时，插件自动停用
 
 **已知限制：** 只支持竖屏；只支持系统键盘；选「随大小变化」时个别应用排版可能不正常；打开后停在聊天里还是首页，取决于应用自己。
 
-**隐私：** 不收集、不上传任何内容。除了关于页到 GitHub 检查新版本，不联网。
+**隐私：** 不收集、不上传任何内容。除了关于页到 GitHub 检查新版本，不联网。反馈报告会先完整显示，不会自动发送。
 
 设置在「设置 › xrsylph」。""",
-        "rows": [("版本", "0.3.2（预览版）"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.3.3（预览版）"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues")],
     },
     "changelog": [
+        ("0.3.3 (pre-release)", '- Report an Issue now puts together a report you can save as an image and send to the developer, with no GitHub account needed. You see the full text first, and nothing is sent automatically\n- An app is now quit whenever you do not open it again within 10 seconds of closing its window, even if it has a card in the app switcher. Apps on a call, playing media or in Picture in Picture are left alone\n- Fixed: in some apps, typing could push the content out of view\n- Fixed: an app using Picture in Picture could be quit after you closed its window',
+                                '- 「反馈问题」会整理一份报告，可以存成图片直接发给作者，不需要 GitHub。内容会先完整显示，不会自动发送\n- 关闭小窗后，10 秒内没有再打开就结束应用，不再看多任务里有没有它的卡片。正在通话、播放或使用画中画时不会结束\n- 修复：在部分应用里打字时，内容会被顶出画面\n- 修复：使用画中画时，关闭小窗后应用可能被结束'),
         ("0.3.2 (pre-release)", '- Open a window any time, without waiting for a notification: hold the bottom of the screen until the app icons appear, then release to open the last app you used. Slide to pick another, or move away to cancel. You can switch to holding the clock at the top left under Gestures\n- Touch and hold a Home Screen icon and choose Open in Window. Works with every app\n- New Content option: Fixed Scale (the default) shrinks the full-screen app as a whole; Fits Size shows more as the window gets bigger\n- About 10 seconds after you push the window away or double-tap to close it, the app is quit. Apps with a card in the app switcher, on a call or playing media are left alone\n- The window now shows the whole app by default instead of cutting off the bottom, so it is taller than before\n- Going full screen from the window is smoother, with no pause or jump when you let go\n- Reorganized the Gestures page\n- Fixed: the latest messages could be hidden while typing\n- Fixed: taps near the bottom of the window could hit the keyboard instead\n- Fixed: with Launch Apps Early on, an app you had already opened could be closed by the tweak',
                                 '- 不用等通知，随时打开小窗：按住屏幕底部，出现应用图标后松手，打开上次用过的；滑动换一个，移开取消。也可以在「手势」里改成按住左上角的时间\n- 长按桌面图标，菜单里多了「小窗打开」，所有应用都能用\n- 「显示内容」选项：「固定比例」（默认）把全屏的画面整个缩小；「随大小变化」是小窗越大，显示的内容越多\n- 推走或双击关闭小窗，约 10 秒后自动结束这个应用。多任务里有它的卡片，或正在通话、播放时，不会结束\n- 小窗默认显示应用的完整画面，不再裁掉底部，所以比之前高\n- 从小窗拉成全屏更连贯，松手后画面不再停顿或跳动\n- 重新整理了「手势」设置页\n- 修复：打字时，最新消息可能被挡住\n- 修复：点小窗底部时，可能误触到键盘\n- 修复：开着「提前启动应用」时，已经打开用过的应用可能被插件结束'),
         ("0.2.1 (pre-release)", "Added a Discord link for feedback and suggestions.", "新增 Discord 入口，可以反馈问题和提建议。"),
