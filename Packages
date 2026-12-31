@@ -302,6 +302,25 @@ Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/icon.png
 Name: xrkit
 Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/depiction.json
 
+Package: com.xyrith.xrkit
+Version: 0.3.4
+Architecture: iphoneos-arm64e
+Maintainer: xyrith
+Installed-Size: 3576
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.xyrith.xrkit_0.3.4_iphoneos-arm64e.deb
+Size: 296044
+MD5sum: a1452574711ec044c465515b018ba291
+SHA1: 9f3dbe28be9d785b2e0b6960c5334af467dd6cf1
+SHA256: 156668f54a0b59e88688e8f5e76b1b1cc4c1d01d3a7ddd4703e7c06550e467f7
+Section: Tweaks
+Description: All-in-one tweak for iOS 17: Home Screen, Lock Screen, Control Center and App Switcher. Only tested on iOS 17.3.1; requires a roothide jailbreak.
+Author: xyrith
+Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/
+Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/icon.png
+Name: xrkit
+Sileodepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/depiction.json
+
 Package: com.xyrith.xrlens
 Version: 0.1.0
 Architecture: iphoneos-arm64e

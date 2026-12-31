@@ -5,7 +5,7 @@ body{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7
 .card{background:#fff;border-radius:12px;padding:12px 16px;margin-bottom:12px}h3{margin:12px 0 4px}ul{padding-left:20px;margin:4px 0}
 .head{display:flex;align-items:center;gap:12px}.head img{width:60px;height:60px;border-radius:13px}a{color:#6FB596}
 .shots{display:flex;gap:8px;overflow-x:auto}.shots img{width:30%;min-width:120px;border-radius:10px}</style></head><body>
-<div class="card head"><img src="icon.png" alt=""><div><b>xrkit</b> 0.3.3<br><small>All‑in‑one tweak for jailbroken iOS 17</small></div></div>
+<div class="card head"><img src="icon.png" alt=""><div><b>xrkit</b> 0.3.4<br><small>All‑in‑one tweak for jailbroken iOS 17</small></div></div>
 
 <div class="card"><p>All‑in‑one tweak for jailbroken iOS 17: Home Screen, Lock Screen, Control Center and the App Switcher, each change behind its own switch.</p><h3>Home Screen</h3>
 <ul>
@@ -70,7 +70,13 @@ body{font:16px -apple-system,sans-serif;margin:0;padding:16px;background:#f2f2f7
 <li>卡片大小、圆角、间距、上下位置</li>
 </ul>
 <p>设置在「设置 › xrkit」，部分选项需要注销才生效。</p><p><b>只在 iOS 17.3.1 上测试过</b>，其他版本可能部分功能不生效。需要 <b>roothide</b> 越狱环境。设置页有中文和英文（关于 › 语言）。</p></div>
-<div class="card"><h3>Changelog · 更新日志</h3><h3>0.3.3</h3><p>Added a Discord link for feedback and suggestions.</p><p>新增 Discord 入口，可以反馈问题和提建议。</p><h3>0.3.2</h3><ul>
+<div class="card"><h3>Changelog · 更新日志</h3><h3>0.3.4</h3><ul>
+<li>Keep Awake in Control Center now only works while unlocked: on the Lock Screen (for example when a notification lights it up) the screen dims and turns off as usual, and Keep Awake resumes after you unlock</li>
+<li>New Report an Issue page in About: a problem report (versions, device model, changed settings, installed tweaks, recent crash logs; no device identifiers or file paths) you can read first, then save as an image with a QR code to send privately, copy, or open on GitHub. Replaces Copy Debug Info</li>
+</ul><ul>
+<li>控制中心「屏幕常亮」只在解锁时生效：在锁屏界面上（比如来通知时屏幕被点亮）会照常变暗熄屏，解锁后自动恢复常亮</li>
+<li>关于页新的「反馈问题」：整理一份问题报告（版本、机型、改过的设置、已装插件、最近的崩溃记录，不含设备标识和文件路径），先看全文，再存成带二维码的图片私信给作者、复制，或者去 GitHub 提。取代原来的「复制问题信息」</li>
+</ul><h3>0.3.3</h3><p>Added a Discord link for feedback and suggestions.</p><p>新增 Discord 入口，可以反馈问题和提建议。</p><h3>0.3.2</h3><ul>
 <li>Fixed: the Personal Hotspot control in Control Center lit up but didn&#x27;t actually turn on the hotspot. It now works like the system&#x27;s hotspot button and shows the real state</li>
 <li>Fixed: with Pull Down to Clear on, swiping down from the top-right corner or the Dynamic Island inside an app could close the app. Card gestures now only work while the app switcher is open</li>
 </ul><ul>

@@ -44,7 +44,7 @@ PACKAGES = {
 - Card size, corners, spacing, position
 
 Settings live in Settings › xrkit; some options need a respring.""",
-        "rows": [("Version", "0.3.3"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
+        "rows": [("Version", "0.3.4"), ("Supported iOS", "iOS 17 (tested on 17.3.1)"), ("Jailbreak", "roothide"), ("Author", "xyrith")],
         "buttons": [("Source Code", ""), ("Report an Issue", "/issues")],
     },
     "zh": {
@@ -77,10 +77,12 @@ Settings live in Settings › xrkit; some options need a respring.""",
 - 卡片大小、圆角、间距、上下位置
 
 设置在「设置 › xrkit」，部分选项需要注销才生效。""",
-        "rows": [("版本", "0.3.3"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
+        "rows": [("版本", "0.3.4"), ("适用系统", "iOS 17（只在 17.3.1 测过）"), ("越狱环境", "roothide"), ("作者", "xyrith")],
         "buttons": [("源代码", ""), ("反馈问题", "/issues")],
     },
     "changelog": [
+        ("0.3.4", "- Keep Awake in Control Center now only works while unlocked: on the Lock Screen (for example when a notification lights it up) the screen dims and turns off as usual, and Keep Awake resumes after you unlock\n- New Report an Issue page in About: a problem report (versions, device model, changed settings, installed tweaks, recent crash logs; no device identifiers or file paths) you can read first, then save as an image with a QR code to send privately, copy, or open on GitHub. Replaces Copy Debug Info",
+                  "- 控制中心「屏幕常亮」只在解锁时生效：在锁屏界面上（比如来通知时屏幕被点亮）会照常变暗熄屏，解锁后自动恢复常亮\n- 关于页新的「反馈问题」：整理一份问题报告（版本、机型、改过的设置、已装插件、最近的崩溃记录，不含设备标识和文件路径），先看全文，再存成带二维码的图片私信给作者、复制，或者去 GitHub 提。取代原来的「复制问题信息」"),
         ("0.3.3", "Added a Discord link for feedback and suggestions.", "新增 Discord 入口，可以反馈问题和提建议。"),
         ("0.3.2", "- Fixed: the Personal Hotspot control in Control Center lit up but didn't actually turn on the hotspot. It now works like the system's hotspot button and shows the real state\n- Fixed: with Pull Down to Clear on, swiping down from the top-right corner or the Dynamic Island inside an app could close the app. Card gestures now only work while the app switcher is open",
                   "- 修复：控制中心「个人热点」按钮亮了，热点却没有真正打开。现在和系统热点按钮走同一套开关，按钮显示实际状态\n- 修复：开着「下拉清除全部」时，在 App 里从右上角或灵动岛往下滑可能把 App 关掉。现在卡片手势只在多任务界面打开时生效"),

@@ -28,7 +28,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "0.3.3"
+     "text": "0.3.4"
     },
     {
      "class": "DepictionTableTextView",
@@ -87,7 +87,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "0.3.3"
+     "text": "0.3.4"
     },
     {
      "class": "DepictionTableTextView",
@@ -125,6 +125,15 @@
    "tabname": "Changelog",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.3.4",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Keep Awake in Control Center now only works while unlocked: on the Lock Screen (for example when a notification lights it up) the screen dims and turns off as usual, and Keep Awake resumes after you unlock\n- New Report an Issue page in About: a problem report (versions, device model, changed settings, installed tweaks, recent crash logs; no device identifiers or file paths) you can read first, then save as an image with a QR code to send privately, copy, or open on GitHub. Replaces Copy Debug Info\n\n- 控制中心「屏幕常亮」只在解锁时生效：在锁屏界面上（比如来通知时屏幕被点亮）会照常变暗熄屏，解锁后自动恢复常亮\n- 关于页新的「反馈问题」：整理一份问题报告（版本、机型、改过的设置、已装插件、最近的崩溃记录，不含设备标识和文件路径），先看全文，再存成带二维码的图片私信给作者、复制，或者去 GitHub 提。取代原来的「复制问题信息」"
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "0.3.3",
